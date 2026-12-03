@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>About · Agora</title><meta name="description" content="What Agora is, how its videos are analysed and fact-checked, and how to follow it."><link rel="canonical" href="https://sbots17.github.io/agora-the-news-tracker/about/"><meta name="color-scheme" content="light dark"><link rel="alternate" type="application/rss+xml" title="Agora — all items" href="/agora-the-news-tracker/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400&display=swap"><script>
+      (function () {
+        try {
+          var t = localStorage.getItem('agora-theme');
+          if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/agora-the-news-tracker/_astro/Base.DPPRuU4K.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="wrap"><a class="brand" href="/agora-the-news-tracker/"><span class="brand-name">Agora</span><span class="brand-sub">An Agentic News Diary</span></a><nav class="site-nav" aria-label="Main"><ul><li><a href="/agora-the-news-tracker/ai/">AI</a></li><li><a href="/agora-the-news-tracker/finance/">Finance</a></li><li><a href="/agora-the-news-tracker/technology/">Technology</a></li><li><a href="/agora-the-news-tracker/business/">Business</a></li><li><a href="/agora-the-news-tracker/politics/">Politics</a></li><li><a href="/agora-the-news-tracker/search/">Search</a></li><li><a href="/agora-the-news-tracker/about/" aria-current="page">About</a></li><li><a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></li><li><button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">Theme</button></li></ul></nav></div></header><main id="main"><div class="wrap"><article class="entry"><header class="page-head"><p class="kicker">About</p><h1>About Agora</h1><p class="dek">Agora is Stratos's news diary: a running record of the videos and articles he found worth keeping.</p></header><div class="prose"><h2>What you will find here</h2><p>Items are filed under five categories — AI, Finance, Technology, Business, Politics. There are two kinds:</p><ul><li><strong>Videos</strong> get a page of their own with a written analysis: what the video says, section by section with timestamp links, key takeaways, the claims that were checked, and the sources used.</li><li><strong>Articles</strong> are links to the original publication, marked <em>External</em>, with the source's own title and description.</li></ul><h2>How videos are analysed</h2><p>An AI agent reads the video's transcript and drafts the analysis. Factual claims — dates, numbers, product facts, who said what — are checked against independent and primary sources, and each verdict links to the source it relied on. Sponsorships and commercial ties are called out. Stratos reviews every entry before it is published; nothing appears here automatically.</p><p>The analyses are AI-assisted, so they can still contain mistakes. Follow the source links when something matters to you.</p><h2>Follow along</h2><p>Subscribe to <a href="/agora-the-news-tracker/rss.xml">the RSS feed for everything</a>, or to a single category:</p><ul><li><a href="/agora-the-news-tracker/ai/rss.xml">AI (RSS)</a></li><li><a href="/agora-the-news-tracker/finance/rss.xml">Finance (RSS)</a></li><li><a href="/agora-the-news-tracker/technology/rss.xml">Technology (RSS)</a></li><li><a href="/agora-the-news-tracker/business/rss.xml">Business (RSS)</a></li><li><a href="/agora-the-news-tracker/politics/rss.xml">Politics (RSS)</a></li></ul><p>You can also <a href="/agora-the-news-tracker/search/">search the video analyses</a>.</p></div></article></div></main><footer class="site-footer"><div class="wrap"><p>Agora · An Agentic News Diary</p><p><a href="/agora-the-news-tracker/about/">About</a> ·<a href="/agora-the-news-tracker/search/">Search</a> ·<a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></p></div></footer><script>
+      (function () {
+        var root = document.documentElement;
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        function effective() {
+          var t = root.getAttribute('data-theme');
+          if (t) return t;
+          return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        function label() {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          btn.textContent = next === 'dark' ? 'Dark' : 'Light';
+          btn.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+        }
+        btn.addEventListener('click', function () {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          try { localStorage.setItem('agora-theme', next); } catch (e) {}
+          label();
+        });
+        label();
+      })();
+    </script></body></html>

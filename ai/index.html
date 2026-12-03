@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI · Agora</title><meta name="description" content="Agora — An Agentic News Diary: AI-assisted notes on AI, finance, technology, business and politics."><link rel="canonical" href="https://sbots17.github.io/agora-the-news-tracker/ai/"><meta name="color-scheme" content="light dark"><link rel="alternate" type="application/rss+xml" title="Agora — all items" href="/agora-the-news-tracker/rss.xml"><link rel="alternate" type="application/rss+xml" title="Agora — AI" href="/agora-the-news-tracker/ai/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400&display=swap"><script>
+      (function () {
+        try {
+          var t = localStorage.getItem('agora-theme');
+          if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/agora-the-news-tracker/_astro/Base.DPPRuU4K.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="wrap"><a class="brand" href="/agora-the-news-tracker/"><span class="brand-name">Agora</span><span class="brand-sub">An Agentic News Diary</span></a><nav class="site-nav" aria-label="Main"><ul><li><a href="/agora-the-news-tracker/ai/" aria-current="page">AI</a></li><li><a href="/agora-the-news-tracker/finance/">Finance</a></li><li><a href="/agora-the-news-tracker/technology/">Technology</a></li><li><a href="/agora-the-news-tracker/business/">Business</a></li><li><a href="/agora-the-news-tracker/politics/">Politics</a></li><li><a href="/agora-the-news-tracker/search/">Search</a></li><li><a href="/agora-the-news-tracker/about/">About</a></li><li><a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></li><li><button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">Theme</button></li></ul></nav></div></header><main id="main"><div class="wrap"><header class="page-head"><p class="kicker">Category</p><h1>AI</h1><p class="meta">2 items· <a href="/agora-the-news-tracker/ai/rss.xml">Subscribe to AI (RSS)</a></p></header><ul class="grid" aria-label="AI items"><li class="card"><a class="card-thumb" href="/agora-the-news-tracker/videos/the-making-of-anthropic/" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/sof3vW4mHTs/maxresdefault.jpg" alt="Thumbnail: The making of Anthropic" loading="lazy" decoding="async" width="640" height="360" referrerpolicy="no-referrer"></a><div class="card-labels"><span class="kicker">Video</span><span class="meta">AI</span><time class="meta" datetime="2026-11-19">2026-11-19</time></div><h3><a href="/agora-the-news-tracker/videos/the-making-of-anthropic/">The making of Anthropic</a></h3><p class="summary">Anthropic&#39;s seven co-founders tell the company&#39;s origin story in a 15-minute film, from scaling-law research at OpenAI and the 2021 public-benefit incorporation, through the &quot;years of suck&quot; behind the frontier, to Claude 3 Opus, Claude Code and the restricted Mythos/Project Glasswing release. The dates and product milestones mostly check out against Anthropic&#39;s own announcements. It is a corporate self-portrait, so the framing of safety-versus-revenue trade-offs is the company&#39;s own.</p><p class="source meta">Video: Anthropic</p></li><li class="card"><a class="card-thumb" href="/agora-the-news-tracker/videos/i-tried-100-ai-tools-these-7-are-the-best/" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/hgLI491ajG0/maxresdefault.jpg" alt="Thumbnail: I Tried 100+ AI Tools. These 7 Are the Best" loading="lazy" decoding="async" width="640" height="360" referrerpolicy="no-referrer"></a><div class="card-labels"><span class="kicker">Video</span><span class="meta">AI</span><time class="meta" datetime="2026-10-19">2026-10-19</time></div><h3><a href="/agora-the-news-tracker/videos/i-tried-100-ai-tools-these-7-are-the-best/">I Tried 100+ AI Tools. These 7 Are the Best</a></h3><p class="summary">Nate Herk names the seven AI tools he still uses every week: Claude Code/Codex, OpenRouter, a Hostinger VPS, Grok Bot, Glaido, Kie.ai and Trigger.dev. Most of the product facts hold up. Two things deserve a closer look: the Hostinger segment is sponsored, and Herk is a partner in Glaido, whose privacy claims hide that transcription runs in the cloud.</p><p class="source meta">Video: Nate Herk | AI Automation</p></li></ul></div></main><footer class="site-footer"><div class="wrap"><p>Agora · An Agentic News Diary</p><p><a href="/agora-the-news-tracker/about/">About</a> ·<a href="/agora-the-news-tracker/search/">Search</a> ·<a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></p></div></footer><script>
+      (function () {
+        var root = document.documentElement;
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        function effective() {
+          var t = root.getAttribute('data-theme');
+          if (t) return t;
+          return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        function label() {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          btn.textContent = next === 'dark' ? 'Dark' : 'Light';
+          btn.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+        }
+        btn.addEventListener('click', function () {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          try { localStorage.setItem('agora-theme', next); } catch (e) {}
+          label();
+        });
+        label();
+      })();
+    </script></body></html>

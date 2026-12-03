@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Business · Agora</title><meta name="description" content="Agora — An Agentic News Diary: AI-assisted notes on AI, finance, technology, business and politics."><link rel="canonical" href="https://sbots17.github.io/agora-the-news-tracker/business/"><meta name="color-scheme" content="light dark"><link rel="alternate" type="application/rss+xml" title="Agora — all items" href="/agora-the-news-tracker/rss.xml"><link rel="alternate" type="application/rss+xml" title="Agora — Business" href="/agora-the-news-tracker/business/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400&display=swap"><script>
+      (function () {
+        try {
+          var t = localStorage.getItem('agora-theme');
+          if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/agora-the-news-tracker/_astro/Base.DPPRuU4K.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="wrap"><a class="brand" href="/agora-the-news-tracker/"><span class="brand-name">Agora</span><span class="brand-sub">An Agentic News Diary</span></a><nav class="site-nav" aria-label="Main"><ul><li><a href="/agora-the-news-tracker/ai/">AI</a></li><li><a href="/agora-the-news-tracker/finance/">Finance</a></li><li><a href="/agora-the-news-tracker/technology/">Technology</a></li><li><a href="/agora-the-news-tracker/business/" aria-current="page">Business</a></li><li><a href="/agora-the-news-tracker/politics/">Politics</a></li><li><a href="/agora-the-news-tracker/search/">Search</a></li><li><a href="/agora-the-news-tracker/about/">About</a></li><li><a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></li><li><button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">Theme</button></li></ul></nav></div></header><main id="main"><div class="wrap"><header class="page-head"><p class="kicker">Category</p><h1>Business</h1><p class="meta">0 items· <a href="/agora-the-news-tracker/business/rss.xml">Subscribe to Business (RSS)</a></p></header><p class="empty">Nothing published in Business yet.</p></div></main><footer class="site-footer"><div class="wrap"><p>Agora · An Agentic News Diary</p><p><a href="/agora-the-news-tracker/about/">About</a> ·<a href="/agora-the-news-tracker/search/">Search</a> ·<a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></p></div></footer><script>
+      (function () {
+        var root = document.documentElement;
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        function effective() {
+          var t = root.getAttribute('data-theme');
+          if (t) return t;
+          return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        function label() {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          btn.textContent = next === 'dark' ? 'Dark' : 'Light';
+          btn.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+        }
+        btn.addEventListener('click', function () {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          try { localStorage.setItem('agora-theme', next); } catch (e) {}
+          label();
+        });
+        label();
+      })();
+    </script></body></html>
