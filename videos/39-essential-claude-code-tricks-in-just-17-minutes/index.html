@@ -1,0 +1,311 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>39 Essential Claude Code Tricks in Just 17 Minutes · Agora</title><meta name="description" content="Nate Herk packs 39 Claude Code tips into four levels: setup, prompting, oversight, and scaling. They run from auto mode and context hygiene to /ship, /goal, /advisor and Claude Code Projects. Most cited studies and features check out. The headline auto-compact default is out of date: current Claude Code already compacts near 400K on 1M models, which is the threshold he recommends setting by hand."><link rel="canonical" href="https://sbots17.github.io/agora-the-news-tracker/videos/39-essential-claude-code-tricks-in-just-17-minutes/"><meta name="color-scheme" content="light dark"><link rel="alternate" type="application/rss+xml" title="Agora — all items" href="/agora-the-news-tracker/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"><script>
+      (function () {
+        try {
+          var t = localStorage.getItem('agora-theme');
+          if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/agora-the-news-tracker/_astro/Base.r0Bo8yNJ.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="topbar"><div class="wrap"><a class="brand" href="/agora-the-news-tracker/"><span class="brand-mark" aria-hidden="true">A</span><span class="brand-name">Agora</span></a><nav class="streams-nav" aria-label="Main"><ul><li><a href="/agora-the-news-tracker/news/">News</a></li><li><a href="/agora-the-news-tracker/deep-dives/">Deep Dives</a></li><li><a href="/agora-the-news-tracker/articles/">Articles</a></li><li><a href="/agora-the-news-tracker/diary/">Diary</a></li><li class="nav-extra"><a href="/agora-the-news-tracker/about/">About</a></li></ul></nav><div class="tools"><a class="icon-btn search-link" href="/agora-the-news-tracker/search/" aria-label="Search"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"></circle><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.6"></path></svg></a><form class="search" role="search" action="/agora-the-news-tracker/search/" method="get"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.8"></circle><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.8"></path></svg><label class="visually-hidden" for="site-search">Search the analyses</label><input id="site-search" name="q" type="search" placeholder="Search" autocomplete="off"><kbd aria-hidden="true" id="search-key">⌘K</kbd></form><button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button><a class="btn btn-primary" href="/agora-the-news-tracker/rss.xml">Subscribe</a><a class="btn btn-ghost guide-btn" href="/agora-the-news-tracker/guide/">Guide</a><details class="more-menu"><summary class="icon-btn" aria-label="More pages"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></summary><ul><li><a href="/agora-the-news-tracker/about/">About</a></li><li><a href="/agora-the-news-tracker/guide/">Guide</a></li><li><a href="/agora-the-news-tracker/search/">Search</a></li><li><a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></li></ul></details></div></div></header><main id="main"><div class="wrap"><article class="entry" data-pagefind-body><header class="entry-head"><p class="kicker"><span>Video</span> · <a href="/agora-the-news-tracker/ai/" data-pagefind-filter="category">AI</a></p><h1>39 Essential Claude Code Tricks in Just 17 Minutes</h1><p class="dek">Nate Herk packs 39 Claude Code tips into four levels: setup, prompting, oversight, and scaling. They run from auto mode and context hygiene to /ship, /goal, /advisor and Claude Code Projects. Most cited studies and features check out. The headline auto-compact default is out of date: current Claude Code already compacts near 400K on 1M models, which is the threshold he recommends setting by hand.</p><figure class="entry-figure"><a href="https://www.youtube.com/watch?v=hdFfDdPXRVk" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/hdFfDdPXRVk/maxresdefault.jpg" alt="Watch “39 Essential Claude Code Tricks in Just 17 Minutes” on YouTube (opens in a new tab)" width="1280" height="720" referrerpolicy="no-referrer" data-pagefind-meta="image[src], image_alt[alt]"></a><figcaption class="credit meta">Video: <a href="https://www.youtube.com/watch?v=hdFfDdPXRVk" target="_blank" rel="noopener noreferrer">Nate Herk | AI Automation</a> · 17:32 · <time datetime="2026-12-04">2026-12-04</time></figcaption></figure><ul class="tags" aria-label="Tags"><li>Claude Code</li><li>Anthropic</li><li>Nate Herk</li><li>AI coding agents</li><li>auto mode</li><li>context management</li><li>Claude Fable</li><li>prompting</li></ul></header><div class="prose"><p>Nate Herk’s fast-paced listicle sorts 39 Claude Code habits into four “levels”: fixing your setup, talking to the agent better, managing it like an employee, and scaling it the way Anthropic’s own team says it works. It is useful as a map of late-2026 Claude Code features (auto mode, <code>/goal</code>, <code>/advisor</code>, <code>/ship</code>, background sessions, Projects) and of the research now behind common advice about context rot and stale <code>CLAUDE.md</code> files. Most of its numbers trace back to real sources. A few are simplified, and one default setting has changed since he configured it. The video also contains a paid Clay segment and plugs for the creator’s own mods and community.</p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li>Level 1: setup and context hygiene</li>
+<li>Level 2: prompting patterns</li>
+<li>Level 3: verification, review and guardrails</li>
+<li>Level 4: scaling with parallel agents</li>
+<li>Key takeaways</li>
+<li>Claims checked</li>
+<li>Sources &amp; further reading</li>
+<li>Timestamp index</li>
+</ul>
+<h2 id="level-1-setup-and-context-hygiene">Level 1: setup and context hygiene</h2>
+<p>The first ten tips are about the environment, not the prompts.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Tip</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Use auto mode instead of approving every command (<a href="https://youtu.be/hdFfDdPXRVk?t=28">0:28</a>)</td>
+<td>The 89% vs ~14% figures match Anthropic’s August 2026 study. Anthropic’s March engineering post gives a 17% miss rate on real “overeager” actions, so the “one in 10” slip-through is optimistic in some settings.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Match effort to the task; default to medium (<a href="https://youtu.be/hdFfDdPXRVk?t=58">0:58</a>)</td>
+<td>Personal experience: high effort can overthink and burn usage. Not a measured claim.</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>/clear</code> or <code>/rewind</code> after two failed corrections (<a href="https://youtu.be/hdFfDdPXRVk?t=93">1:33</a>)</td>
+<td>Based on a September context-rot study. See the refinement below.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Lower the auto-compact threshold to 400K (<a href="https://youtu.be/hdFfDdPXRVk?t=125">2:05</a>)</td>
+<td>Current Claude Code already does this by default (“auto” = 400K window on 1M models).</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Write “don’ts” with reasons; move hard bans into permissions (<a href="https://youtu.be/hdFfDdPXRVk?t=163">2:43</a>)</td>
+<td>Consistent with Anthropic’s guidance that newer models over-apply ALL-CAPS absolutes.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Add “when instructions and code disagree, the code wins” (<a href="https://youtu.be/hdFfDdPXRVk?t=192">3:12</a>)</td>
+<td>Backed by arXiv 2610.30571.</td>
+</tr>
+<tr>
+<td>7–8</td>
+<td>Audit old prompts; keep <code>CLAUDE.md</code> to routing, not facts Claude can read itself (<a href="https://youtu.be/hdFfDdPXRVk?t=220">3:40</a>)</td>
+<td>The “/doctor prompt audit” command and the Lance Martin result were not verified.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Clay for lead data (<a href="https://youtu.be/hdFfDdPXRVk?t=243">4:03</a>)</td>
+<td><strong>Sponsored segment.</strong></td>
+</tr>
+<tr>
+<td>10</td>
+<td>Raise <code>cleanupPeriodDays</code> (default 30) and mine old sessions (<a href="https://youtu.be/hdFfDdPXRVk?t=290">4:50</a>)</td>
+<td>The default is correct. Mining session logs for repeated instructions is a good habit.</td>
+</tr>
+</tbody>
+</table>
+<p>Tips 3 and 4 have a slightly odd relationship. The context-rot study does show that task-related context hurts Opus 5 more than unrelated filler. But the context was self-generated Q&amp;A about each task’s environment, not “its own earlier attempts”, and the sample was only 20 tasks. On auto-compact, Herk describes 967K as the default and his 400K as a custom tweak. Anthropic’s model-config docs now say the reverse: native-1M models default to an “auto” window of 400K, compacting at about 367K. The ~967K trigger applies only if you opt back into 1M (or run a version older than v2.1.334). In practice his advice matches the current default.</p>
+<h2 id="level-2-prompting-patterns">Level 2: prompting patterns</h2>
+<p>Level 2 (<a href="https://youtu.be/hdFfDdPXRVk?t=317">5:17</a>) is mostly about how to delegate, not clever wording:</p>
+<ul>
+<li><strong>Ask questions until you’re 95% sure</strong> (<a href="https://youtu.be/hdFfDdPXRVk?t=336">5:36</a>) and <strong>generate several plans from different angles</strong> before choosing one.</li>
+<li><strong>“Be ambitious”</strong> and spell out what “done” looks like: empty states, error states, wired-up save flows (<a href="https://youtu.be/hdFfDdPXRVk?t=370">6:10</a>). The anecdote about 200 website iterations without a single web search is his own and was not checked.</li>
+<li><strong>The ownership sentence</strong> (<a href="https://youtu.be/hdFfDdPXRVk?t=415">6:55</a>). “You are the owner and long-term maintainer of this codebase…” comes from Anthropic’s Fable 5.2 prompting guide, as Simon Willison noted. It reportedly raised duplicate-code consolidation from under 10% to ~75% of runs. Herk correctly adds the caveat that it costs more tokens and produces changes nobody asked for.</li>
+<li><strong>Root-cause the miss</strong> (“why couldn’t you find that?”) and record the lesson as a one-line rule. <strong>Push back on chores</strong> Claude hands back to you.</li>
+<li><strong>Artifacts</strong> (<a href="https://youtu.be/hdFfDdPXRVk?t=485">8:05</a>) as live, private, auto-updating pages for team deliverables.</li>
+</ul>
+<h2 id="level-3-verification-review-and-guardrails">Level 3: verification, review and guardrails</h2>
+<p>Level 3 (<a href="https://youtu.be/hdFfDdPXRVk?t=516">8:36</a>) has the most substantive advice: make the agent prove its own work against your own quality bar (<a href="https://youtu.be/hdFfDdPXRVk?t=543">9:03</a>), and give it ways to check things it can’t natively perceive (transcripts and frame grids for video).</p>
+<table>
+<thead>
+<tr>
+<th>Mechanism</th>
+<th>What the video says</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/code-review</code> + Codex (<a href="https://youtu.be/hdFfDdPXRVk?t=598">9:58</a>)</td>
+<td>Fresh-context review, then a second opinion from a different model family</td>
+<td>The official OpenAI plugin exists (<code>openai/codex-plugin-cc</code>). Its command is <code>/codex:review</code>.</td>
+</tr>
+<tr>
+<td><code>/ship</code> (<a href="https://youtu.be/hdFfDdPXRVk?t=615">10:15</a>)</td>
+<td>Commit, push, open the PR, review, watch CI, answer comments; no merge unless permitted</td>
+<td>Launched in beta in late November 2026, per coverage. The Boris Cherny “all day, every day” quote was not found.</td>
+</tr>
+<tr>
+<td>Review panel and break-in testing (<a href="https://youtu.be/hdFfDdPXRVk?t=640">10:40</a>)</td>
+<td>Persona sub-agents; three sub-agents logged in as different users trying cross-account access</td>
+<td>A sound practice; no checkable claim.</td>
+</tr>
+<tr>
+<td>Implicit state machines prompt (<a href="https://youtu.be/hdFfDdPXRVk?t=666">11:06</a>)</td>
+<td>Viral prompt for surfacing unplanned app states</td>
+<td>View count not checked.</td>
+</tr>
+<tr>
+<td>Deny rules and scoped keys (<a href="https://youtu.be/hdFfDdPXRVk?t=690">11:30</a>)</td>
+<td>“If an agent can touch something, assume it eventually will”; the 150,000-email discount-code story</td>
+<td>The anecdote is unverified, but the principle matches Anthropic’s own advice to put absolutes in permissions, not prompts.</td>
+</tr>
+<tr>
+<td>Vet third-party skills; quarterly audits (<a href="https://youtu.be/hdFfDdPXRVk?t=715">11:55</a>)</td>
+<td>Treat skills as prompts that can carry hidden instructions</td>
+<td>Sensible supply-chain hygiene.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="level-4-scaling-with-parallel-agents">Level 4: scaling with parallel agents</h2>
+<p>Level 4 (<a href="https://youtu.be/hdFfDdPXRVk?t=759">12:39</a>) starts from Lydia Hallie’s AI Engineer talk. Her claim is that Anthropic engineers now manage dozens of sessions, and that internal code changes went from ~2,500/day in May to 30,000+/day in September. Write-ups of the talk attribute that figure to merged monorepo changes, but the primary post was not retrieved here. The rest of the level describes tools for running many agents:</p>
+<ul>
+<li><strong>One “home repo”</strong> for skills, settings and wikis, with client data kept separate (<a href="https://youtu.be/hdFfDdPXRVk?t=778">12:58</a>).</li>
+<li><strong>Prompt cache</strong> (<a href="https://youtu.be/hdFfDdPXRVk?t=808">13:28</a>). On a subscription the main conversation gets a one-hour cache TTL, which matches the docs. Subagents get five minutes, and so does usage billed to credits. The $3.50 vs 8¢ example is his own estimate.</li>
+<li><strong>Mods and session handoffs</strong> (<a href="https://youtu.be/hdFfDdPXRVk?t=825">13:45</a>). These are self-built add-ons that also promote his community. The handoff-vs-auto-compact distinction is useful: use handoffs when you are driving the session, auto-compact for unattended runs.</li>
+<li><strong><code>/background</code>, <code>/fork</code>, cross-session messaging</strong> (<a href="https://youtu.be/hdFfDdPXRVk?t=881">14:41</a>).</li>
+<li><strong><code>/goal</code></strong> (<a href="https://youtu.be/hdFfDdPXRVk?t=905">15:05</a>). Confirmed in the docs: a separate small model (Haiku by default) evaluates the completion condition after each turn.</li>
+<li><strong>Chunking into many agents</strong> (<a href="https://youtu.be/hdFfDdPXRVk?t=925">15:25</a>), <strong><code>/advisor fable</code></strong> (<a href="https://youtu.be/hdFfDdPXRVk?t=942">15:42</a>), which is documented as experimental, and an <strong>orchestrator-only prompt</strong> that keeps the expensive model out of the actual execution (<a href="https://youtu.be/hdFfDdPXRVk?t=970">16:10</a>).</li>
+<li><strong>Claude Code Projects</strong> (<a href="https://youtu.be/hdFfDdPXRVk?t=1003">16:43</a>). This is the official version of that orchestrator pattern: one coordinating conversation that spawns threads. It is in public beta and is not limited to Pro, Max and Ultra; the docs also list Team and Enterprise. It runs on the web and in the desktop app, not in the CLI.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>The strongest advice is the cheapest: lower auto-compact (now the default anyway), clear or rewind failed paths, and add a “code wins over stale docs, and report conflicts” line to your global instructions.</li>
+<li>Put absolute prohibitions in permissions and scoped credentials, not in ALL-CAPS prompt text. A classifier that misses 11–17% of dangerous actions is not a guardrail on its own.</li>
+<li>Verification, not prompting, is what lets you stop watching: fresh-context reviews, cross-model review, <code>/goal</code> evaluators and self-checking against an explicit quality bar.</li>
+<li>Several headline numbers are vendor-run (auto mode) or small-sample (context rot: 20 tasks). Treat them as directional.</li>
+<li>The video mixes neutral tips with sponsor content (Clay) and the creator’s own products (mods, starter kit, community).</li>
+</ul>
+<h2 id="claims-checked">Claims checked</h2>
+<table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Verdict</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Auto mode blocked 89% of dangerous commands vs ~14% caught by humans; ~1 in 10 slip through (<a href="https://youtu.be/hdFfDdPXRVk?t=30">0:30</a>)</td>
+<td>Missing context</td>
+<td>Anthropic’s August study (1,053 paid developers) gives 89% vs 13.6%. Anthropic’s March engineering post gives a 17% false-negative rate on real overeager actions (n=52). <a href="https://simonwillison.net/2026/Aug/8/auto-mode/">Simon Willison</a>, <a href="https://www.anthropic.com/engineering/claude-code-auto-mode">Anthropic engineering</a></td>
+</tr>
+<tr>
+<td>September test: 250K unrelated tokens didn’t hurt Opus 5, but its “own earlier attempts” cut solved tasks ~15% (<a href="https://youtu.be/hdFfDdPXRVk?t=93">1:33</a>)</td>
+<td>Refined</td>
+<td>Boolean AI study (15 Sep 2026): pass rate 0.50 → 0.425 with related context. The related context was self-generated Q&amp;A about each task’s environment, not prior attempts; the sample was 20 terminal-bench tasks. <a href="https://www.boolean.ai/blog/context-rot-quantified">Boolean AI</a></td>
+</tr>
+<tr>
+<td>By default Claude Code auto-compacts at ~967K tokens (<a href="https://youtu.be/hdFfDdPXRVk?t=125">2:05</a>)</td>
+<td>Wrong</td>
+<td>Current docs: on native-1M models the default “auto” window is 400K (compacts at ~367K). ~967K applies only after <code>/autocompact 1M</code> or on versions before v2.1.334. <a href="https://code.claude.com/docs/en/model-config">Claude Code model config</a></td>
+</tr>
+<tr>
+<td>October paper: 40 projects, Claude noticed the conflict in 79/80 runs yet followed the stale file; one line raised code-following to ~91% (<a href="https://youtu.be/hdFfDdPXRVk?t=177">2:57</a>)</td>
+<td>Verified</td>
+<td>arXiv 2610.30571 (22 Oct 2026): 320 runs on 40 Python projects; Claude Code noted the conflict in 79/80 runs; code-following rose from 4.2% to 91.4%. <a href="https://arxiv.org/abs/2610.30571">arXiv</a></td>
+</tr>
+<tr>
+<td>Claude Code deletes session history after 30 days by default (<code>cleanupPeriodDays</code>) (<a href="https://youtu.be/hdFfDdPXRVk?t=290">4:50</a>)</td>
+<td>Verified</td>
+<td>The settings docs describe <code>cleanupPeriodDays</code> as local transcript retention, “default: 30 days”. <a href="https://github.com/anthropics/claude-code/issues/2543">GitHub issue quoting docs</a>, <a href="https://code.claude.com/docs/en/settings-reference">settings reference</a></td>
+</tr>
+<tr>
+<td>The “owner and long-term maintainer” sentence took Fable from &lt;10% to ~75% duplicate-code merging (<a href="https://youtu.be/hdFfDdPXRVk?t=415">6:55</a>)</td>
+<td>Verified</td>
+<td>Quoted from Anthropic’s “Prompting Claude Fable 5.2” guide, with the same figures. <a href="https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/">Simon Willison, 10 Nov 2026</a></td>
+</tr>
+<tr>
+<td>OpenAI has an official Codex plugin for Claude Code with a “/codex review” (<a href="https://youtu.be/hdFfDdPXRVk?t=598">9:58</a>)</td>
+<td>Refined</td>
+<td>Official <code>openai/codex-plugin-cc</code> (March 2026); the command is <code>/codex:review</code>, plus <code>/codex:adversarial-review</code>. <a href="https://raw.githubusercontent.com/openai/codex-plugin-cc/HEAD/README.md">GitHub README</a></td>
+</tr>
+<tr>
+<td><code>/ship</code> just launched in beta: commits, pushes, opens the PR, reviews, fixes checks, answers comments; Boris Cherny uses it daily (<a href="https://youtu.be/hdFfDdPXRVk?t=615">10:15</a>)</td>
+<td>Refined</td>
+<td>Coverage describes a 23 Nov 2026 beta with this workflow, including up to 7 days of PR watching. The primary announcement and the Cherny quote were not found. <a href="https://dev.to/kargatharaaakash/how-to-try-claude-ship-today-ship-a-starter-approvalsyml-and-the-settings-that-decide-what-5655">DEV guide</a>, <a href="https://xiaohu.ai/en/article/claude-code-ship/">XiaoHu.AI</a></td>
+</tr>
+<tr>
+<td>Anthropic went from ~2,500 code changes/day in May to 30,000+/day in September (<a href="https://youtu.be/hdFfDdPXRVk?t=770">12:50</a>)</td>
+<td>Refined</td>
+<td>Cited in Lydia Hallie’s AI Engineer talk. Write-ups attribute it to an October Anthropic source-control post about merged monorepo changes; the primary post was not retrieved. <a href="https://sparsenotes.com/posts/2026/11/rethinking-claude-code-best-practices-lydia-hallie/">Sparse Notes</a>, <a href="https://ai.engineer/talks/vlfCjWuv4es-rethinking-claude-code-best-practices">talk page</a></td>
+</tr>
+<tr>
+<td>On a subscription the prompt cache lasts about an hour (<a href="https://youtu.be/hdFfDdPXRVk?t=808">13:28</a>)</td>
+<td>Verified</td>
+<td>Docs: the main conversation gets a 1-hour TTL within plan usage; subagents and usage billed to credits get 5 minutes. <a href="https://code.claude.com/docs/en/prompt-caching">Prompt caching docs</a></td>
+</tr>
+<tr>
+<td><code>/goal</code> keeps working until a done condition is met, with a separate model checking after each turn (<a href="https://youtu.be/hdFfDdPXRVk?t=905">15:05</a>)</td>
+<td>Verified</td>
+<td>Docs: a separate evaluator (Haiku by default) checks the condition after every turn. <a href="https://code.claude.com/docs/en/goal">/goal docs</a></td>
+</tr>
+<tr>
+<td>Claude Code Projects is in beta on Pro, Max and Ultra, still rolling out (<a href="https://youtu.be/hdFfDdPXRVk?t=1003">16:43</a>)</td>
+<td>Refined</td>
+<td>Public beta on Pro, Max, Ultra, Team and Enterprise; gradual rollout with a waitlist; web and desktop app only. <a href="https://code.claude.com/docs/en/claude-projects">Projects docs</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="sources--further-reading">Sources &amp; further reading</h2>
+<ul>
+<li><a href="https://ai.engineer/talks/vlfCjWuv4es-rethinking-claude-code-best-practices">Rethinking Claude Code Best Practices, Lydia Hallie (AI Engineer)</a>: the talk the video’s Level 4 is modelled on</li>
+<li><a href="https://www.anthropic.com/engineering/claude-code-auto-mode">Claude Code auto mode, Anthropic Engineering</a>: classifier design and the 17% false-negative “honest number”</li>
+<li><a href="https://simonwillison.net/2026/Aug/8/auto-mode/">Simon Willison on auto mode becoming the default</a>: summary of the 1,053-developer study</li>
+<li><a href="https://arxiv.org/abs/2610.30571">Stale Instruction Files Override the Code in Coding Agents (arXiv 2610.30571)</a>: the stale CLAUDE.md/AGENTS.md study and its one-sentence fix</li>
+<li><a href="https://www.boolean.ai/blog/context-rot-quantified">Context Rot Quantified, Boolean AI</a>: Opus 5 vs GPT-5.6 Sol at 0/250K/500K tokens</li>
+<li><a href="https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/">Simon Willison: Prompting Claude Fable 5.2</a>: source of the ownership sentence and its measured effect</li>
+<li><a href="https://code.claude.com/docs/en/model-config">Claude Code docs: model config and auto-compaction</a>: current 400K “auto” default and <code>/autocompact</code></li>
+<li><a href="https://code.claude.com/docs/en/prompt-caching">Claude Code docs: prompt caching</a>: TTL buckets and actions that invalidate the cache</li>
+<li><a href="https://code.claude.com/docs/en/goal">Claude Code docs: /goal</a> and <a href="https://code.claude.com/docs/en/advisor">/advisor</a>: official behaviour of both commands</li>
+<li><a href="https://code.claude.com/docs/en/claude-projects">Claude Code docs: Projects</a>: plans, rollout and how threads work</li>
+<li><a href="https://raw.githubusercontent.com/openai/codex-plugin-cc/HEAD/README.md">openai/codex-plugin-cc README</a>: the official Codex plugin for Claude Code</li>
+</ul>
+<h2 id="timestamp-index">Timestamp index</h2>
+<ul>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=0">0:00</a> Intro</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=19">0:19</a> Level 1: Fix Your Setup</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=28">0:28</a> #1 Auto mode</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=58">0:58</a> #2 Effort levels</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=93">1:33</a> #3 Context rot, /clear and /rewind</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=125">2:05</a> #4 Auto-compact threshold</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=163">2:43</a> #5 Writing “don’ts”</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=192">3:12</a> #6 “The code wins” line</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=220">3:40</a> #7–8 Prompt audit, lean CLAUDE.md</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=243">4:03</a> #9 Clay (sponsored)</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=290">4:50</a> #10 Session retention</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=317">5:17</a> Level 2: Talk to It Better</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=336">5:36</a> #12–13 Questions until 95% sure, multiple plans</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=370">6:10</a> #14 Be ambitious</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=415">6:55</a> #15 Ownership sentence</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=485">8:05</a> #18 Artifacts</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=516">8:36</a> Level 3: Manage It Like an Employee</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=543">9:03</a> #20 Make it prove its work</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=598">9:58</a> #22 /code-review and Codex review</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=615">10:15</a> #23 /ship</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=640">10:40</a> #24–26 Review panel, break-in test, state machines</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=690">11:30</a> #27 Deny rules and scoped keys</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=715">11:55</a> #28–29 Vetting skills, quarterly audit</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=759">12:39</a> Level 4: Scale It Like Anthropic Does</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=778">12:58</a> #30 Home repo</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=808">13:28</a> #31–32 Prompt cache and mods</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=851">14:11</a> #33 Session handoff</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=881">14:41</a> #34 Background sessions and /fork</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=905">15:05</a> #35 /goal</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=925">15:25</a> #36 Chunking across many agents</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=942">15:42</a> #37 /advisor</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=970">16:10</a> #38 Orchestrator-only prompt</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=1003">16:43</a> #39 Claude Code Projects</li>
+<li><a href="https://youtu.be/hdFfDdPXRVk?t=1036">17:16</a> Final Thoughts</li>
+</ul>
+<p><em>Basis: AI-assisted analysis of the video; claims checked against the linked sources.</em></p>
+</div><p class="entry-note" data-pagefind-ignore>AI-assisted analysis; claims checked against the linked sources.</p></article></div></main><footer class="site-footer"><div class="wrap"><div><p class="foot-brand">Agora</p><p>An Agentic News Diary. AI-assisted notes on AI, finance, technology, business and politics, reviewed before they are published.</p></div><nav aria-labelledby="foot-read"><h2 id="foot-read">Read</h2><ul><li><a href="/agora-the-news-tracker/news/">News</a></li><li><a href="/agora-the-news-tracker/deep-dives/">Deep Dives</a></li><li><a href="/agora-the-news-tracker/articles/">Articles</a></li><li><a href="/agora-the-news-tracker/diary/">Diary</a></li></ul></nav><nav aria-labelledby="foot-agora"><h2 id="foot-agora">Agora</h2><ul><li><a href="/agora-the-news-tracker/about/">About</a></li><li><a href="/agora-the-news-tracker/guide/">Guide</a></li><li><a href="/agora-the-news-tracker/search/">Search</a></li><li><a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></li></ul></nav></div></footer><script>
+      (function () {
+        var root = document.documentElement;
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        function effective() {
+          var t = root.getAttribute('data-theme');
+          if (t) return t;
+          return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        function label() {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          btn.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+        }
+        btn.addEventListener('click', function () {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          try { localStorage.setItem('agora-theme', next); } catch (e) {}
+          label();
+        });
+        label();
+      })();
+      (function () {
+        // Cmd+K / Ctrl+K focuses the search field.
+        var input = document.getElementById('site-search');
+        var key = document.getElementById('search-key');
+        if (!input) return;
+        var mac = /Mac|iPhone|iPad/.test(navigator.platform || '');
+        if (key) key.textContent = mac ? '⌘K' : 'Ctrl K';
+        document.addEventListener('keydown', function (e) {
+          if ((e.metaKey || e.ctrlKey) && (e.key === 'k' || e.key === 'K')) {
+            e.preventDefault();
+            input.focus();
+            input.select();
+          }
+        });
+      })();
+    </script></body></html>

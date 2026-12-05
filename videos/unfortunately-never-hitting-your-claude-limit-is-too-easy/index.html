@@ -1,0 +1,213 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Unfortunately, Never Hitting Your Claude Limit is Too Easy · Agora</title><meta name="description" content="Nate Herk gives five habits for stretching Claude plan limits: read /usage, keep Opus and Fable off routine work, keep subagents short-lived, keep chats small with /autocompact and /clear, and skip viral token savers like RTK and Caveman. Most of the mechanics match Anthropic's docs. One point is out of date: on current Claude Code, auto-compaction on 1M models already defaults to about 400K, not 967K. The free Fable limit resets also restore less than the video suggests."><link rel="canonical" href="https://sbots17.github.io/agora-the-news-tracker/videos/unfortunately-never-hitting-your-claude-limit-is-too-easy/"><meta name="color-scheme" content="light dark"><link rel="alternate" type="application/rss+xml" title="Agora — all items" href="/agora-the-news-tracker/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"><script>
+      (function () {
+        try {
+          var t = localStorage.getItem('agora-theme');
+          if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/agora-the-news-tracker/_astro/Base.r0Bo8yNJ.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="topbar"><div class="wrap"><a class="brand" href="/agora-the-news-tracker/"><span class="brand-mark" aria-hidden="true">A</span><span class="brand-name">Agora</span></a><nav class="streams-nav" aria-label="Main"><ul><li><a href="/agora-the-news-tracker/news/">News</a></li><li><a href="/agora-the-news-tracker/deep-dives/">Deep Dives</a></li><li><a href="/agora-the-news-tracker/articles/">Articles</a></li><li><a href="/agora-the-news-tracker/diary/">Diary</a></li><li class="nav-extra"><a href="/agora-the-news-tracker/about/">About</a></li></ul></nav><div class="tools"><a class="icon-btn search-link" href="/agora-the-news-tracker/search/" aria-label="Search"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"></circle><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.6"></path></svg></a><form class="search" role="search" action="/agora-the-news-tracker/search/" method="get"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.8"></circle><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.8"></path></svg><label class="visually-hidden" for="site-search">Search the analyses</label><input id="site-search" name="q" type="search" placeholder="Search" autocomplete="off"><kbd aria-hidden="true" id="search-key">⌘K</kbd></form><button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button><a class="btn btn-primary" href="/agora-the-news-tracker/rss.xml">Subscribe</a><a class="btn btn-ghost guide-btn" href="/agora-the-news-tracker/guide/">Guide</a><details class="more-menu"><summary class="icon-btn" aria-label="More pages"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></summary><ul><li><a href="/agora-the-news-tracker/about/">About</a></li><li><a href="/agora-the-news-tracker/guide/">Guide</a></li><li><a href="/agora-the-news-tracker/search/">Search</a></li><li><a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></li></ul></details></div></div></header><main id="main"><div class="wrap"><article class="entry" data-pagefind-body><header class="entry-head"><p class="kicker"><span>Video</span> · <a href="/agora-the-news-tracker/ai/" data-pagefind-filter="category">AI</a></p><h1>Unfortunately, Never Hitting Your Claude Limit is Too Easy</h1><p class="dek">Nate Herk gives five habits for stretching Claude plan limits: read /usage, keep Opus and Fable off routine work, keep subagents short-lived, keep chats small with /autocompact and /clear, and skip viral token savers like RTK and Caveman. Most of the mechanics match Anthropic&#39;s docs. One point is out of date: on current Claude Code, auto-compaction on 1M models already defaults to about 400K, not 967K. The free Fable limit resets also restore less than the video suggests.</p><figure class="entry-figure"><a href="https://www.youtube.com/watch?v=H2nWsau3ItE" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/H2nWsau3ItE/maxresdefault.jpg" alt="Watch “Unfortunately, Never Hitting Your Claude Limit is Too Easy” on YouTube (opens in a new tab)" width="1280" height="720" referrerpolicy="no-referrer" data-pagefind-meta="image[src], image_alt[alt]"></a><figcaption class="credit meta">Video: <a href="https://www.youtube.com/watch?v=H2nWsau3ItE" target="_blank" rel="noopener noreferrer">Nate Herk | AI Automation</a> · 11:45 · <time datetime="2026-12-02">2026-12-02</time></figcaption></figure><ul class="tags" aria-label="Tags"><li>Claude Code</li><li>Anthropic</li><li>usage limits</li><li>prompt caching</li><li>subagents</li><li>Opus 5.5</li><li>Fable 5.2</li><li>RTK</li></ul></header><div class="prose"><p>In this 11-minute explainer, Nate Herk (AI Automation channel) offers five fixes for running out of Claude subscription usage, plus a tip about free “limit resets”. He says the advice comes from Anthropic’s documentation, from posts by people who measured their own usage, and from his own Claude Code logs. The video is useful because it explains <em>why</em> usage disappears: prompt-cache expiry, idle subagents, long contexts and background check-ins. These costs are mostly invisible to users. Most of the claims hold up against Anthropic’s current docs. A few are already out of date or overstated, and the video also promotes two tools that are only available in the creator’s own community.</p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li>The core idea: cache, not token counts</li>
+<li>The five fixes, checked against the docs</li>
+<li>Where the video is outdated or overstated</li>
+<li>Key takeaways</li>
+<li>Claims checked</li>
+<li>Sources &amp; further reading</li>
+<li>Timestamp index</li>
+</ul>
+<h2 id="the-core-idea-cache-not-token-counts">The core idea: cache, not token counts</h2>
+<p>Every fix in the video depends on one point. Each message resends the whole conversation, but most of it is read from the prompt cache at a much lower rate (<a href="https://youtu.be/H2nWsau3ItE?t=31">0:31</a>). Herk says that 96% of the 2.37 billion tokens in his logs were cache reads, yet they made up only about 40% of the cost at API prices. So a raw token count says little. What matters is what <em>breaks</em> or <em>expires</em> the cache. Anthropic’s prompt-caching page describes the same model: requests are matched by exact prefix, and actions such as switching models, compaction, or adding an MCP server invalidate the cache.</p>
+<p>That gives the video its main framing: an expired cache costs you more than a large context does. Two lifetimes matter:</p>
+<table>
+<thead>
+<tr>
+<th>Request type</th>
+<th>Default cache TTL on a subscription (per Anthropic docs)</th>
+<th>Practical consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Main conversation</td>
+<td>1 hour</td>
+<td>A coffee break is fine, but a lunch break means a full re-read (<a href="https://youtu.be/H2nWsau3ItE?t=492">8:12</a>)</td>
+</tr>
+<tr>
+<td>Subagents, workflows, forks, compaction</td>
+<td>5 minutes</td>
+<td>Idle subagents waiting for more work rebuild their cache over and over (<a href="https://youtu.be/H2nWsau3ItE?t=248">4:08</a>)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="the-five-fixes-checked-against-the-docs">The five fixes, checked against the docs</h2>
+<p><strong>1. Run <code>/usage</code> first (<a href="https://youtu.be/H2nWsau3ItE?t=29">0:29</a>).</strong> The description is accurate. On Pro, Max, Ultra, Team and Enterprise plans, <code>/usage</code> attributes recent usage to skills, subagents, plugins and MCP servers. It also lists recommendations such as “Trim CLAUDE.md · 49k tokens per request”, and <code>d</code>/<code>w</code> toggles between the last day and the last week. The <code>f</code> fix shortcut exists too (v2.1.305+), but it is narrower than “Claude makes the changes for you”. It runs <code>/effort</code> changes directly, and for other rows it sends Claude a prompt that shows each change before applying it. Some rows it does not handle at all. The local-only caveat is correct: the data comes from session history on that machine and excludes other devices and claude.ai.</p>
+<p><strong>2. Don’t use your biggest model for everything (<a href="https://youtu.be/H2nWsau3ItE?t=127">2:07</a>).</strong> Anthropic’s model-config docs confirm that Opus 5.5 is the default on Pro, Max, Ultra, Team and Enterprise. The <code>opus</code> alias switched to Opus 5.5 in v2.1.280 (late September, according to third-party changelogs). <code>opusplan</code> works as described, but the prompt-caching docs note a detail the video leaves out: each toggle in and out of plan mode is a model switch and starts a fresh cache. The advice on effort is accurate. Opus 5.5 defaults to medium, Anthropic says medium matches Opus 5 on high, and on a subscription, changing effort on Opus 5.5, Sonnet 5.5, Haiku 5.5 and Fable 5.1+ keeps the cache. Switching models does not. The relative costs Herk quotes (Fable ≈ 3.5× Opus, Opus ≈ 2.5× Sonnet per request) come from his own logs and depend on his workload. They are not list-price ratios.</p>
+<p><strong>3. Watch what runs in the background (<a href="https://youtu.be/H2nWsau3ItE?t=237">3:57</a>).</strong> The example is real. Developer Haz (@diegohaz) posted that one session used 76% of his weekly limit in under 24 hours, while orchestrating 5–7 parallel subagents whose short-lived caches kept expiring. Anthropic’s Lydia Hallie replied with the “one task per subagent, then done” advice and pointed to <code>subagentPromptCacheTtl</code>, which accepts <code>5m</code> or <code>1h</code>. <code>CLAUDE_CODE_SUBAGENT_MODEL</code> exists and sets the default model for subagents that have no model assigned. The video simplifies this slightly. A subagent definition’s own <code>model</code> field, including <code>inherit</code>, takes precedence over the variable. The docs also list loops and <code>/goal</code> check-ins as idle usage. Since v2.1.246 goal check-ins are capped at three per goal, and <code>CLAUDE_CODE_GOAL_CHECKIN_MINUTES=0</code> turns them off. This is the “bonus tip” at <a href="https://youtu.be/H2nWsau3ItE?t=400">6:40</a>.</p>
+<p><strong>4. Keep every chat small (<a href="https://youtu.be/H2nWsau3ItE?t=410">6:50</a>).</strong> The advice to use <code>/clear</code> is fully supported, and Anthropic’s docs say <code>/clear</code> “costs nothing”. The auto-compact claim is out of date. Current docs say that 1M-context models use an <code>auto</code> window of 400K, which compacts at about 367K tokens. Compaction at about 967K happens only if you opt into the full 1M, or on Claude Code versions before v2.1.334. Typing <code>/autocompact 400k</code> is therefore mostly redundant for an up-to-date install, though it still helps people who chose to keep 1M. Herk’s “Cache Keeper” and “session handoff” tools are his own, distributed through his community. They were not evaluated here.</p>
+<p><strong>5. Skip the viral token savers (<a href="https://youtu.be/H2nWsau3ItE?t=549">9:09</a>).</strong> This is the best-supported section. JetBrains benchmarked RTK on Claude Code and found tasks about 7.6% <em>more</em> expensive at low effort (median), with no change at high effort. Over the same run, RTK’s own counter reported about 96 million tokens “saved”. The cause was extra turns: the agent needed more steps to get the same work done. The Caveman numbers match the figures reported from its README (6,983 → 4,334 tokens with “answer concisely” → 4,119 with /caveman, on a small n=10 sample). The point stands that a single instruction gets you most of the effect. The advice to disable unused MCP servers matches Anthropic’s cost guidance. That guidance also notes that MCP tool definitions are now deferred by default, which makes the overhead smaller than it used to be.</p>
+<h2 id="where-the-video-is-outdated-or-overstated">Where the video is outdated or overstated</h2>
+<ul>
+<li><strong>Auto-compact default.</strong> As explained above, current Claude Code already compacts 1M sessions near 400K by default. The 967K figure applies only to the full-1M opt-in or to older versions.</li>
+<li><strong>“Refills your whole window” (<a href="https://youtu.be/H2nWsau3ItE?t=0">0:00</a>, <a href="https://youtu.be/H2nWsau3ItE?t=643">10:43</a>).</strong> According to Anthropic’s help article, a Fable 5.2 launch reset restores only the <em>weekly</em> usage spent on Fable models, plus the full five-hour window if the account has one. Usage on other models stays counted in the weekly limit. Max and Ultra get one to three resets depending on how long they have been subscribed, and the resets expire on March 8, 2027.</li>
+<li><strong>Unsourced personal figures.</strong> The 2.37B tokens, the 47% subagent share, the “$500 vs $80” comparison and the “$946 of $1,300” claim come from Herk’s own logs and cannot be checked.</li>
+<li><strong>“Daily limit” wording (<a href="https://youtu.be/H2nWsau3ItE?t=156">2:36</a>).</strong> Claude plans use five-hour and weekly windows, not daily ones.</li>
+<li><strong>Transcript artefacts.</strong> “FreeCodeCamp community” and “Questma” look like speech-to-text errors. The first is probably his free Skool community; the second could not be identified, so its “1,700 attempts” study is unverified.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Most invisible usage comes from cache rebuilds, not raw token volume. Idle subagents (5-minute cache) and long breaks in the main chat (1-hour cache) are the main triggers.</li>
+<li>Choose the model at the start of a session. On current models, changing effort mid-session keeps the cache; switching models does not.</li>
+<li>Give subagents one task each, and pick a cheaper default with <code>CLAUDE_CODE_SUBAGENT_MODEL</code>. Per-definition <code>model</code> fields take precedence over it.</li>
+<li>Use <code>/clear</code> freely. Update Claude Code rather than hand-tuning <code>/autocompact</code>, because the 400K default already exists.</li>
+<li>Token-compression tools can make the bill go up by adding turns. Measure what you pay, not what the tool reports it saved.</li>
+<li>Fable limit resets help, but they restore Fable weekly usage and the five-hour window, not your entire weekly allowance.</li>
+</ul>
+<h2 id="claims-checked">Claims checked</h2>
+<table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Verdict</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/usage</code> breaks down usage by skills, subagents, MCP; has recommendations, <code>f</code> to fix, d/w toggle; local machine only (<a href="https://youtu.be/H2nWsau3ItE?t=62">1:02</a>)</td>
+<td>Verified</td>
+<td>Anthropic’s costs page describes all of this; <code>f</code> needs v2.1.305+ and shows each change first. <a href="https://code.claude.com/docs/en/costs">Claude Code docs: costs</a></td>
+</tr>
+<tr>
+<td>Opus is now the default on Pro (changed from Sonnet in September) and on basically every plan (<a href="https://youtu.be/H2nWsau3ItE?t=127">2:07</a>)</td>
+<td>Verified</td>
+<td>Docs: Pro, Max, Ultra, Team, Enterprise default to Opus 5.5; the alias switched in v2.1.280. The September date comes from third-party reports. <a href="https://code.claude.com/docs/en/model-config">Model config</a> · <a href="https://mixed-news.com/en/claude-code-default-model-opus-pro-team-standard-plans/">mixed-news</a></td>
+</tr>
+<tr>
+<td>Opus 5.5 defaults to medium effort; medium matches or beats Opus 5 on high (<a href="https://youtu.be/H2nWsau3ItE?t=187">3:07</a>)</td>
+<td>Verified</td>
+<td>Anthropic: matched Opus 5 high with 20–25% fewer output tokens (Anthropic’s own testing). <a href="https://www.anthropic.com/claude-opus-5-5">Introducing Opus 5.5</a></td>
+</tr>
+<tr>
+<td>Switching effort mid-session no longer breaks the cache; switching model does (<a href="https://youtu.be/H2nWsau3ItE?t=217">3:37</a>)</td>
+<td>Verified</td>
+<td>True on a subscription or API key for Opus 5.5, Sonnet 5.5, Haiku 5.5 and Fable 5.1+, but not on Bedrock or Agent Platform. <a href="https://code.claude.com/docs/en/prompt-caching">Prompt caching</a></td>
+</tr>
+<tr>
+<td>Main chat cache lasts 1 hour, subagents 5 minutes; <code>subagentPromptCacheTtl</code> can be set to 1h (<a href="https://youtu.be/H2nWsau3ItE?t=248">4:08</a>)</td>
+<td>Verified</td>
+<td>The docs’ TTL table matches; the setting accepts <code>5m</code>/<code>1h</code> (v2.1.242+). <a href="https://code.claude.com/docs/en/prompt-caching">Prompt caching</a></td>
+</tr>
+<tr>
+<td>A developer burned 76% of his weekly limit in under 24 hours in one session with up to 7 subagents (<a href="https://youtu.be/H2nWsau3ItE?t=0">0:00</a>)</td>
+<td>Verified</td>
+<td>Haz’s X post describes 5–7 parallel subagents and short subagent cache lifetimes. <a href="https://x.com/diegohaz/status/2108662928501035481">X post</a></td>
+</tr>
+<tr>
+<td>Background subagent status updates became ~99% cheaper as of Nov 4, 2026 (<a href="https://youtu.be/H2nWsau3ItE?t=338">5:38</a>)</td>
+<td>Refined</td>
+<td>Reported from a ClaudeDevs announcement dated Nov 4 or 5 (sources differ); status lines are now generated by Haiku and need v2.1.316+. Only secondary sources found. <a href="https://finance.biggo.com/news/a8ef6165-8c1f-43de-a0c7-1c58e357ddcc">BigGo report</a></td>
+</tr>
+<tr>
+<td>On 1M models, Claude Code doesn’t auto-compact until ~967K (<a href="https://youtu.be/H2nWsau3ItE?t=410">6:50</a>)</td>
+<td>Missing context</td>
+<td>Current default <code>auto</code> = 400K (compacts at ~367K); ~967K applies only to the full-1M opt-in or versions before v2.1.334. <a href="https://code.claude.com/docs/en/model-config">Model config: auto-compact</a></td>
+</tr>
+<tr>
+<td>RTK has ~90K GitHub stars; JetBrains found it ~7.6% more expensive at low effort while its counter claimed 96M tokens saved (<a href="https://youtu.be/H2nWsau3ItE?t=553">9:13</a>)</td>
+<td>Refined</td>
+<td>JetBrains: +7.6% median at low effort, ~0% at high; ~96.2M “saved” per coverage. A mid-2026 listing shows about 82K stars. <a href="https://blog.jetbrains.com/ai/2026/07/rtk-claude-code-token-savings/">JetBrains blog</a> · <a href="https://www.techtimes.com/articles/321223/20260721/rtk-raises-claude-code-costs-low-effort-jetbrains-benchmark-debunks-6090-claim.htm">TechTimes</a></td>
+</tr>
+<tr>
+<td>Caveman README: ~7,000 output tokens baseline, ~4,300 with “answer concisely”, ~4,100 with /caveman (<a href="https://youtu.be/H2nWsau3ItE?t=583">9:43</a>)</td>
+<td>Verified</td>
+<td>Reported README figures are 6,983 / 4,334 / 4,119 (n=10, measured by the author). <a href="https://raw.githubusercontent.com/juliusbrussee/caveman/HEAD/README.md">Caveman README</a></td>
+</tr>
+<tr>
+<td>Anthropic’s help center says Opus on routine work is the fastest way to drain a “daily” limit (<a href="https://youtu.be/H2nWsau3ItE?t=156">2:36</a>)</td>
+<td>Refined</td>
+<td>Anthropic’s Claude Code guidance says this, but limits run on five-hour and weekly windows, not daily ones. <a href="https://support.claude.com/en/articles/9797557-usage-limit-best-practices">Usage limit best practices</a></td>
+</tr>
+<tr>
+<td>Max/Ultra got 1–3 free limit resets at the Fable 5.2 launch that refill your whole window (<a href="https://youtu.be/H2nWsau3ItE?t=643">10:43</a>)</td>
+<td>Refined</td>
+<td>1–3 resets depending on how long you have subscribed, expiring Mar 8, 2027. A reset restores only Fable weekly usage plus the five-hour window. <a href="https://support.claude.com/en/articles/17506494-claude-fable-5-2-launch-offers">Anthropic help: Fable 5.2 launch offers</a></td>
+</tr>
+<tr>
+<td>A “Questma” team ran 1,700 attempts concluding RTK doesn’t make AI coding cheaper (<a href="https://youtu.be/H2nWsau3ItE?t=553">9:13</a>)</td>
+<td>Unverified</td>
+<td>The name is probably mistranscribed; no source found.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="sources--further-reading">Sources &amp; further reading</h2>
+<ul>
+<li><a href="https://code.claude.com/docs/en/costs">Claude Code docs: Manage costs effectively</a>: <code>/usage</code> breakdown, the fix shortcut, and sources of background usage such as loops, goals and subagents</li>
+<li><a href="https://code.claude.com/docs/en/prompt-caching">Claude Code docs: How Claude Code uses prompt caching</a>: cache TTL buckets, what invalidates the cache, <code>subagentPromptCacheTtl</code></li>
+<li><a href="https://code.claude.com/docs/en/model-config">Claude Code docs: Model configuration</a>: default models per plan, effort defaults, <code>opusplan</code>, auto-compact window, <code>CLAUDE_CODE_SUBAGENT_MODEL</code></li>
+<li><a href="https://www.anthropic.com/claude-opus-5-5">Introducing Claude Opus 5.5 (Anthropic)</a>: launch post with the medium-effort claim</li>
+<li><a href="https://support.claude.com/en/articles/17506494-claude-fable-5-2-launch-offers">Claude Fable 5.2 launch offers (Anthropic Help Center)</a>: who gets limit resets and what a reset restores</li>
+<li><a href="https://blog.jetbrains.com/ai/2026/07/rtk-claude-code-token-savings/">JetBrains: rtk Claude Code token savings benchmark</a>: the primary study behind the RTK claim</li>
+<li><a href="https://www.techtimes.com/articles/321223/20260721/rtk-raises-claude-code-costs-low-effort-jetbrains-benchmark-debunks-6090-claim.htm">TechTimes on the JetBrains RTK benchmark</a>: secondary summary of the RTK findings</li>
+<li><a href="https://x.com/diegohaz/status/2108662928501035481">Haz on X: 76% of weekly limit in under 24 hours</a>: the original subagent cache post</li>
+<li><a href="https://raw.githubusercontent.com/juliusbrussee/caveman/HEAD/README.md">Caveman README</a>: the skill’s own eval against “Answer concisely.”</li>
+<li><a href="https://finance.biggo.com/news/a8ef6165-8c1f-43de-a0c7-1c58e357ddcc">Report on the background subagent status-line fix</a>: secondary coverage of the ~99% per-update reduction</li>
+<li><a href="https://mixed-news.com/en/claude-code-default-model-opus-pro-team-standard-plans/">mixed-news: Claude Code defaults to Opus on Pro</a>: third-party report on the September default change</li>
+</ul>
+<h2 id="timestamp-index">Timestamp index</h2>
+<ul>
+<li><a href="https://youtu.be/H2nWsau3ItE?t=0">0:00</a> Intro: the 90% limit post and the 76%-in-a-day example</li>
+<li><a href="https://youtu.be/H2nWsau3ItE?t=29">0:29</a> Fix 1: run /usage; how caching affects real cost</li>
+<li><a href="https://youtu.be/H2nWsau3ItE?t=62">1:02</a> /usage breakdown, recommendations, <code>f</code> to fix, day/week toggle</li>
+<li><a href="https://youtu.be/H2nWsau3ItE?t=127">2:07</a> Fix 2: stop using your biggest model; Opus as default on Pro</li>
+<li><a href="https://youtu.be/H2nWsau3ItE?t=156">2:36</a> Fable vs Opus vs Sonnet request costs; opusplan</li>
+<li><a href="https://youtu.be/H2nWsau3ItE?t=187">3:07</a> Effort levels; model switching breaks the cache</li>
+<li><a href="https://youtu.be/H2nWsau3ItE?t=237">3:57</a> Fix 3: background work; idle subagents and cache TTL</li>
+<li><a href="https://youtu.be/H2nWsau3ItE?t=278">4:38</a> Subagent model choice and <code>CLAUDE_CODE_SUBAGENT_MODEL</code></li>
+<li><a href="https://youtu.be/H2nWsau3ItE?t=338">5:38</a> Background status-line fix; loops and /goal</li>
+<li><a href="https://youtu.be/H2nWsau3ItE?t=410">6:50</a> Fix 4: keep chats small; /autocompact 400k</li>
+<li><a href="https://youtu.be/H2nWsau3ItE?t=461">7:41</a> /clear and session handoff; cache breaks after an hour</li>
+<li><a href="https://youtu.be/H2nWsau3ItE?t=549">9:09</a> Fix 5: skip viral token savers (RTK, Caveman)</li>
+<li><a href="https://youtu.be/H2nWsau3ItE?t=613">10:13</a> Plain alternatives: concise instructions, fewer MCP servers, routing maps</li>
+<li><a href="https://youtu.be/H2nWsau3ItE?t=643">10:43</a> The free limit reset button (Fable 5.2 launch)</li>
+<li><a href="https://youtu.be/H2nWsau3ItE?t=670">11:10</a> Recap: the three habits that matter most</li>
+</ul>
+<p><em>Basis: AI-assisted analysis of the video; claims checked against the linked sources.</em></p>
+</div><p class="entry-note" data-pagefind-ignore>AI-assisted analysis; claims checked against the linked sources.</p></article></div></main><footer class="site-footer"><div class="wrap"><div><p class="foot-brand">Agora</p><p>An Agentic News Diary. AI-assisted notes on AI, finance, technology, business and politics, reviewed before they are published.</p></div><nav aria-labelledby="foot-read"><h2 id="foot-read">Read</h2><ul><li><a href="/agora-the-news-tracker/news/">News</a></li><li><a href="/agora-the-news-tracker/deep-dives/">Deep Dives</a></li><li><a href="/agora-the-news-tracker/articles/">Articles</a></li><li><a href="/agora-the-news-tracker/diary/">Diary</a></li></ul></nav><nav aria-labelledby="foot-agora"><h2 id="foot-agora">Agora</h2><ul><li><a href="/agora-the-news-tracker/about/">About</a></li><li><a href="/agora-the-news-tracker/guide/">Guide</a></li><li><a href="/agora-the-news-tracker/search/">Search</a></li><li><a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></li></ul></nav></div></footer><script>
+      (function () {
+        var root = document.documentElement;
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        function effective() {
+          var t = root.getAttribute('data-theme');
+          if (t) return t;
+          return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        function label() {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          btn.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+        }
+        btn.addEventListener('click', function () {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          try { localStorage.setItem('agora-theme', next); } catch (e) {}
+          label();
+        });
+        label();
+      })();
+      (function () {
+        // Cmd+K / Ctrl+K focuses the search field.
+        var input = document.getElementById('site-search');
+        var key = document.getElementById('search-key');
+        if (!input) return;
+        var mac = /Mac|iPhone|iPad/.test(navigator.platform || '');
+        if (key) key.textContent = mac ? '⌘K' : 'Ctrl K';
+        document.addEventListener('keydown', function (e) {
+          if ((e.metaKey || e.ctrlKey) && (e.key === 'k' || e.key === 'K')) {
+            e.preventDefault();
+            input.focus();
+            input.select();
+          }
+        });
+      })();
+    </script></body></html>
