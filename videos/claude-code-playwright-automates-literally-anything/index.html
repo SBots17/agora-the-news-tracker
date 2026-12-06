@@ -1,0 +1,195 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Claude Code + Playwright Automates Literally Anything · Agora</title><meta name="description" content="Nate Herk pairs Claude Code with Microsoft's Playwright CLI to show three browser-automation demos: an agent that builds, QA-tests and fixes its own web form, a scraper that collects dentists' phone numbers, and a logged-in bot that likes posts on Skool. The tooling claims check out, but the video leaves out that Skool's platform policy bans automated engagement, and that Playwright no longer supports automating your default Chrome profile."><link rel="canonical" href="https://sbots17.github.io/agora-the-news-tracker/videos/claude-code-playwright-automates-literally-anything/"><meta name="color-scheme" content="light dark"><link rel="alternate" type="application/rss+xml" title="Agora — all items" href="/agora-the-news-tracker/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"><script>
+      (function () {
+        try {
+          var t = localStorage.getItem('agora-theme');
+          if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/agora-the-news-tracker/_astro/Base.DaK5_PuS.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="topbar"><div class="wrap"><a class="brand" href="/agora-the-news-tracker/"><span class="brand-mark" aria-hidden="true">A</span><span class="brand-name">Agora</span></a><nav class="streams-nav" aria-label="Main"><ul><li><a href="/agora-the-news-tracker/ai/">AI</a></li><li><a href="/agora-the-news-tracker/finance/">Finance</a></li><li><a href="/agora-the-news-tracker/technology/">Technology</a></li><li><a href="/agora-the-news-tracker/business/">Business</a></li><li><a href="/agora-the-news-tracker/politics/">Politics</a></li><li><a href="/agora-the-news-tracker/diary/">Diary</a></li><li><a href="/agora-the-news-tracker/topics/">Topics</a></li><li class="nav-extra"><a href="/agora-the-news-tracker/about/">About</a></li></ul></nav><div class="tools"><a class="icon-btn search-link" href="/agora-the-news-tracker/search/" aria-label="Search"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"></circle><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.6"></path></svg></a><form class="search" role="search" action="/agora-the-news-tracker/search/" method="get"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.8"></circle><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.8"></path></svg><label class="visually-hidden" for="site-search">Search the analyses</label><input id="site-search" name="q" type="search" placeholder="Search" autocomplete="off"><kbd aria-hidden="true" id="search-key">⌘K</kbd></form><button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button><a class="btn btn-primary" href="/agora-the-news-tracker/rss.xml">Subscribe</a><a class="btn btn-ghost guide-btn" href="/agora-the-news-tracker/guide/">Guide</a><details class="more-menu"><summary class="icon-btn" aria-label="More pages"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></summary><ul><li><a href="/agora-the-news-tracker/about/">About</a></li><li><a href="/agora-the-news-tracker/guide/">Guide</a></li><li><a href="/agora-the-news-tracker/search/">Search</a></li><li><a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></li></ul></details></div></div></header><main id="main"><div class="wrap"><article class="entry" data-pagefind-body><header class="entry-head"><p class="kicker"><span>Video</span> · <a href="/agora-the-news-tracker/ai/" data-pagefind-filter="category">AI</a></p><h1>Claude Code + Playwright Automates Literally Anything</h1><p class="dek">Nate Herk pairs Claude Code with Microsoft&#39;s Playwright CLI to show three browser-automation demos: an agent that builds, QA-tests and fixes its own web form, a scraper that collects dentists&#39; phone numbers, and a logged-in bot that likes posts on Skool. The tooling claims check out, but the video leaves out that Skool&#39;s platform policy bans automated engagement, and that Playwright no longer supports automating your default Chrome profile.</p><figure class="entry-figure"><a href="https://www.youtube.com/watch?v=J-6pnl5DQg8" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/J-6pnl5DQg8/maxresdefault.jpg" alt="Watch “Claude Code + Playwright Automates Literally Anything” on YouTube (opens in a new tab)" width="1280" height="720" referrerpolicy="no-referrer" data-pagefind-meta="image[src], image_alt[alt]"></a><figcaption class="credit meta">Video: <a href="https://www.youtube.com/watch?v=J-6pnl5DQg8" target="_blank" rel="noopener noreferrer">Nate Herk | AI Automation</a> · 18:50 · <time datetime="2026-04-25">2026-04-25</time></figcaption></figure><ul class="tags" aria-label="Tags"><li>Claude Code</li><li>Playwright CLI</li><li>browser automation</li><li>Nate Herk</li><li>Skool</li><li>AI agents</li><li>QA testing</li><li>MCP</li></ul></header><div class="prose"><p>Nate Herk’s tutorial installs Microsoft’s agent-oriented <strong>Playwright CLI</strong> inside Claude Code and uses it for three live demos. In the first, the agent builds a 12-step web form, then tests it in a visible (“headed”) browser and fixes the bugs it finds. The second searches the web for dentists’ offices and collects their phone numbers. The third likes posts in the creator’s logged-in Skool community. The video ends with a tour of “AIS agent”, a scheduled bot that posts and replies in his community on its own. It matters because it shows the current way of doing browser work with coding agents: a CLI plus skills instead of a heavy MCP server, and scripts that improve through repeated runs. It also skips two things a viewer needs to know: platform rules, and how logged-in sessions are actually supported.</p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li>Setup: why a CLI instead of an MCP server</li>
+<li>Demo 1: the agent tests its own web app</li>
+<li>Demos 2–3: scraping and logged-in sessions</li>
+<li>From scripts to a scheduled agent</li>
+<li>Key takeaways</li>
+<li>Claims checked</li>
+<li>Sources &amp; further reading</li>
+<li>Timestamp index</li>
+</ul>
+<h2 id="setup-why-a-cli-instead-of-an-mcp-server">Setup: why a CLI instead of an MCP server</h2>
+<p>Starting from an empty project, Herk asks Claude Code in plan mode to install Playwright CLI (<a href="https://youtu.be/J-6pnl5DQg8?t=33">0:33</a>). He says he moved away from the <strong>Chrome DevTools MCP</strong> after running <code>/context</code> and seeing how much of the context window its many tool descriptions took up (<a href="https://youtu.be/J-6pnl5DQg8?t=60">1:00</a>). Microsoft’s own README for <code>playwright-cli</code> makes the same argument. It says CLI calls are “more token-efficient” because they avoid loading large tool schemas, and that MCP remains useful for specialised agentic loops. Independent tests are less clear-cut. Checkly found MCP and CLI-plus-skill flows used broadly similar numbers of tokens on the same task, so read “saves a lot of tokens” (<a href="https://youtu.be/J-6pnl5DQg8?t=1044">17:24</a>) as a reasonable but contested claim.</p>
+<p>A useful detail: Playwright CLI is <strong>headless by default</strong>, and you pass <code>--headed</code> to watch it work (<a href="https://youtu.be/J-6pnl5DQg8?t=305">5:05</a>). That matches Herk’s explanation of the two modes.</p>
+<h2 id="demo-1-the-agent-tests-its-own-web-app">Demo 1: the agent tests its own web app</h2>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What happens</th>
+<th>Moment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Build</td>
+<td>One prompt produces a one-question-per-page onboarding form (12 questions) and the agent takes screenshots without being asked</td>
+<td><a href="https://youtu.be/J-6pnl5DQg8?t=181">3:01</a>, <a href="https://youtu.be/J-6pnl5DQg8?t=242">4:02</a></td>
+</tr>
+<tr>
+<td>Test</td>
+<td>The agent writes a QA script and fills the form in a headed browser</td>
+<td><a href="https://youtu.be/J-6pnl5DQg8?t=335">5:35</a>, <a href="https://youtu.be/J-6pnl5DQg8?t=365">6:05</a></td>
+</tr>
+<tr>
+<td>Find</td>
+<td>Two bugs: Enter in the text area doesn’t advance, and the review page never loads (an overlay blocks the edit button)</td>
+<td><a href="https://youtu.be/J-6pnl5DQg8?t=425">7:05</a></td>
+</tr>
+<tr>
+<td>Fix and re-run</td>
+<td>It fixes both and re-runs unprompted until the test passes</td>
+<td><a href="https://youtu.be/J-6pnl5DQg8?t=455">7:35</a>, <a href="https://youtu.be/J-6pnl5DQg8?t=490">8:10</a></td>
+</tr>
+</tbody>
+</table>
+<p>This is the strongest part of the video. Browser-level end-to-end checks catch interaction bugs that unit tests miss, and you watch them being caught here. One caveat, which the video doesn’t discuss: the same agent wrote the app, wrote the test and judged the result. It found real defects, but a builder that grades itself may write tests that its own code passes. Anthropic has argued for keeping the builder and the reviewer separate. Herk’s own proposal, several browsers each testing different things (<a href="https://youtu.be/J-6pnl5DQg8?t=455">7:35</a>), points in that direction.</p>
+<h2 id="demos-23-scraping-and-logged-in-sessions">Demos 2–3: scraping and logged-in sessions</h2>
+<p><strong>Dentists.</strong> The agent is asked to Google dentists in California, visit five sites and pull phone numbers (<a href="https://youtu.be/J-6pnl5DQg8?t=521">8:41</a>). It reports that Google blocked the automation and switches to DuckDuckGo by itself (<a href="https://youtu.be/J-6pnl5DQg8?t=551">9:11</a>). On a second, stricter run it finds five numbers (<a href="https://youtu.be/J-6pnl5DQg8?t=583">9:43</a>). Google routinely serves CAPTCHAs to automated traffic, so the switch is plausible. It also shows that such scrapers depend on which search engine tolerates them.</p>
+<p><strong>Skool.</strong> Claude Code offers three approaches: a persistent profile using his existing Chrome user data, a manual login handed over in headed mode, or attaching to a running browser (<a href="https://youtu.be/J-6pnl5DQg8?t=614">10:14</a>). In practice the script asks for a one-time manual login and then saves the session (<a href="https://youtu.be/J-6pnl5DQg8?t=645">10:45</a>). That is closer to option two plus a saved profile than to reusing his real Chrome profile. This matters because Playwright’s docs say automating Chrome’s <em>default</em> user profile is no longer supported. Since Chrome 136, remote debugging is ignored on the default data directory for security reasons. A dedicated automation profile (<code>--persistent</code> / <code>state-save</code> in Playwright CLI) is the supported route.</p>
+<p>The first runs like and then unlike the same posts and trigger Skool’s “liking too fast” limit (<a href="https://youtu.be/J-6pnl5DQg8?t=706">11:46</a>). After Herk spells out the UI (sort by newest, yellow means liked), it works in about four or five iterations (<a href="https://youtu.be/J-6pnl5DQg8?t=796">13:16</a>, <a href="https://youtu.be/J-6pnl5DQg8?t=861">14:21</a>). The video doesn’t mention that <strong>Skool’s platform policy</strong> prohibits using bots to post or comment, “scraping data or making automation requests”, and manipulating likes through automation. Herk runs his own community, but viewers who copy the demo elsewhere risk their accounts.</p>
+<h2 id="from-scripts-to-a-scheduled-agent">From scripts to a scheduled agent</h2>
+<p>Herk runs these scripts as <strong>scheduled tasks in the Claude desktop app</strong> rather than on Modal or Trigger.dev. He prefers this because each run is a full agent session that can recover from errors (<a href="https://youtu.be/J-6pnl5DQg8?t=891">14:51</a>). Anthropic’s docs confirm that Desktop has local scheduled tasks, which run only while the app is open and the computer is awake. His “AIS agent” posts daily AI news roundups, engages with “wins”, answers notifications and wrote a birthday post nobody asked for (<a href="https://youtu.be/J-6pnl5DQg8?t=922">15:22</a>). When it failed to vote on a poll, it wrote a new script and updated its skill (<a href="https://youtu.be/J-6pnl5DQg8?t=982">16:22</a>). He admits it sometimes replies twice, and that he warned members it may do “random weird things” (<a href="https://youtu.be/J-6pnl5DQg8?t=1044">17:24</a>). He closes by naming alternatives, Vercel’s <strong>agent-browser</strong> and <strong>OpenCLI</strong>, and says the selection criterion is token efficiency plus how well the tool learns, not speed (<a href="https://youtu.be/J-6pnl5DQg8?t=1075">17:55</a>).</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Playwright CLI is Microsoft’s agent-oriented interface to Playwright. It is headless by default, supports persistent profiles and sessions, and installs skills for Claude Code. Microsoft recommends it over its MCP server for coding agents.</li>
+<li>The “CLI saves tokens versus MCP” argument comes from the vendor. Independent measurements are mixed.</li>
+<li>The build → browser-test → fix loop really does catch interaction bugs. When the same agent writes and grades the tests, an independent reviewer is still worth adding.</li>
+<li>Expect several iterations per site. The scripts improve because the agent rewrites them after each failure, not because the agent “remembers”.</li>
+<li>Logged-in automation works best with a dedicated automation profile. Automating your everyday Chrome profile is unsupported in current Playwright and Chrome.</li>
+<li>Platform rules matter: Skool’s policy explicitly bans bot engagement and automated requests. The video doesn’t say so.</li>
+</ul>
+<h2 id="claims-checked">Claims checked</h2>
+<table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Verdict</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Playwright CLI suits Claude Code and saves tokens compared with an MCP server (<a href="https://youtu.be/J-6pnl5DQg8?t=1044">17:24</a>)</td>
+<td>Missing context</td>
+<td>Microsoft’s README says CLI calls are “more token-efficient” by avoiding tool schemas; Checkly’s test found similar token use (<a href="https://raw.githubusercontent.com/microsoft/playwright-cli/main/README.md">README</a>, <a href="https://www.checklyhq.com/blog/mcp-vs-cli-token-efficiency/">Checkly</a>)</td>
+</tr>
+<tr>
+<td>Chrome DevTools MCP takes a lot of context because it has many tools, each with a description (<a href="https://youtu.be/J-6pnl5DQg8?t=60">1:00</a>)</td>
+<td>Verified</td>
+<td>The official server exposes roughly 29–33 tools depending on version, each with a schema (<a href="https://developer.chrome.com/blog/chrome-devtools-mcp">Chrome blog</a>, <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">repo</a>)</td>
+</tr>
+<tr>
+<td>Playwright can run headed or headless (<a href="https://youtu.be/J-6pnl5DQg8?t=305">5:05</a>)</td>
+<td>Verified</td>
+<td>The README says the CLI is headless by default and that <code>--headed</code> shows the browser (<a href="https://raw.githubusercontent.com/microsoft/playwright-cli/main/README.md">README</a>)</td>
+</tr>
+<tr>
+<td>Scripts plus a skill make the process repeatable (<a href="https://youtu.be/J-6pnl5DQg8?t=151">2:31</a>)</td>
+<td>Verified</td>
+<td><code>playwright-cli install --skills</code> installs skills into <code>.claude/skills</code> for Claude Code (<a href="https://raw.githubusercontent.com/microsoft/playwright-cli/main/README.md">README</a>)</td>
+</tr>
+<tr>
+<td>The agent can launch a browser with your existing Chrome user data, already logged in (<a href="https://youtu.be/J-6pnl5DQg8?t=614">10:14</a>)</td>
+<td>Missing context</td>
+<td>Playwright: automating the default Chrome profile “is not supported”; Chrome 136 blocks remote debugging on the default data directory (<a href="https://playwright.dev/docs/api/class-browsertype">Playwright docs</a>, <a href="https://developer.chrome.com/blog/remote-debugging-port">Chrome blog</a>)</td>
+</tr>
+<tr>
+<td>Google blocks the automation, so the agent switched to DuckDuckGo (<a href="https://youtu.be/J-6pnl5DQg8?t=551">9:11</a>)</td>
+<td>Unverified</td>
+<td>Shown only as the agent’s own report in the demo; no independent source for this run</td>
+</tr>
+<tr>
+<td>Skool is one of the least automation-friendly platforms (<a href="https://youtu.be/J-6pnl5DQg8?t=861">14:21</a>)</td>
+<td>Missing context</td>
+<td>Skool’s policy forbids bots posting or commenting, scraping and automation requests, and automated like manipulation (<a href="https://help.skool.com/article/179-platform-policy">Skool platform policy</a>)</td>
+</tr>
+<tr>
+<td>Scheduled tasks in the Claude desktop app can run these automations as agent sessions (<a href="https://youtu.be/J-6pnl5DQg8?t=891">14:51</a>)</td>
+<td>Verified</td>
+<td>Desktop local scheduled tasks start new sessions on a schedule, but only while the app is open and the machine is awake (<a href="https://code.claude.com/docs/en/desktop-scheduled-tasks">Claude Code docs</a>)</td>
+</tr>
+<tr>
+<td>Vercel agent-browser and “Open CLI” are alternative browser CLIs (<a href="https://youtu.be/J-6pnl5DQg8?t=1075">17:55</a>)</td>
+<td>Verified</td>
+<td>vercel-labs/agent-browser is a browser-automation CLI for AI agents; jackwener/opencli is a browser CLI that drives a logged-in Chrome (<a href="https://github.com/vercel-labs/agent-browser">agent-browser</a>, <a href="https://github.com/jackwener/opencli">opencli</a>)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="sources--further-reading">Sources &amp; further reading</h2>
+<ul>
+<li><a href="https://raw.githubusercontent.com/microsoft/playwright-cli/main/README.md">microsoft/playwright-cli README</a>: official docs for the CLI, covering headed mode, sessions, persistent profiles, skills and the comparison with MCP</li>
+<li><a href="https://playwright.dev/agent-cli/introduction">Playwright CLI docs</a>: introduction on playwright.dev</li>
+<li><a href="https://playwright.dev/docs/api/class-browsertype">Playwright BrowserType API</a>: <code>launchPersistentContext</code> and the warning about the default Chrome profile</li>
+<li><a href="https://developer.chrome.com/blog/remote-debugging-port">Changes to remote debugging switches (Chrome blog)</a>: the Chrome 136 security change</li>
+<li><a href="https://www.checklyhq.com/blog/mcp-vs-cli-token-efficiency/">CLIs are more token-efficient than MCP. Or are they? (Checkly)</a>: an independent token measurement</li>
+<li><a href="https://developer.chrome.com/blog/chrome-devtools-mcp">Chrome DevTools MCP announcement</a>: the MCP server Herk moved away from</li>
+<li><a href="https://code.claude.com/docs/en/desktop-scheduled-tasks">Claude Code desktop scheduled tasks</a>: how local scheduled tasks run</li>
+<li><a href="https://help.skool.com/article/179-platform-policy">Skool platform policy</a>: rules on bots, scraping and automated engagement</li>
+<li><a href="https://github.com/vercel-labs/agent-browser">vercel-labs/agent-browser</a> and <a href="https://github.com/jackwener/opencli">jackwener/opencli</a>: the alternative CLIs named in the video</li>
+</ul>
+<h2 id="timestamp-index">Timestamp index</h2>
+<ul>
+<li><a href="https://youtu.be/J-6pnl5DQg8?t=0">0:00</a> Intro: three use cases</li>
+<li><a href="https://youtu.be/J-6pnl5DQg8?t=33">0:33</a> Installing Playwright CLI</li>
+<li><a href="https://youtu.be/J-6pnl5DQg8?t=60">1:00</a> Why not the Chrome DevTools MCP: context cost</li>
+<li><a href="https://youtu.be/J-6pnl5DQg8?t=131">2:11</a> QA testing a web app</li>
+<li><a href="https://youtu.be/J-6pnl5DQg8?t=305">5:05</a> Headed vs headless</li>
+<li><a href="https://youtu.be/J-6pnl5DQg8?t=425">7:05</a> Bugs found, then fixed</li>
+<li><a href="https://youtu.be/J-6pnl5DQg8?t=512">8:32</a> Searching for dentists</li>
+<li><a href="https://youtu.be/J-6pnl5DQg8?t=551">9:11</a> Google blocks, switch to DuckDuckGo</li>
+<li><a href="https://youtu.be/J-6pnl5DQg8?t=608">10:08</a> Logged-in browser sessions (Skool)</li>
+<li><a href="https://youtu.be/J-6pnl5DQg8?t=766">12:46</a> Course-correcting the like script</li>
+<li><a href="https://youtu.be/J-6pnl5DQg8?t=882">14:42</a> Scheduled tasks with AIS agent</li>
+<li><a href="https://youtu.be/J-6pnl5DQg8?t=982">16:22</a> The agent writes new tools (poll voting)</li>
+<li><a href="https://youtu.be/J-6pnl5DQg8?t=1052">17:32</a> Playwright CLI vs other tools</li>
+<li><a href="https://youtu.be/J-6pnl5DQg8?t=1106">18:26</a> Final thoughts</li>
+</ul>
+<p><em>Basis: AI-assisted analysis of the video; claims checked against the linked sources.</em></p>
+</div><p class="entry-note" data-pagefind-ignore>AI-assisted analysis; claims checked against the linked sources.</p></article></div></main><footer class="site-footer"><div class="wrap"><div><p class="foot-brand">Agora</p><p>An Agentic News Diary. AI-assisted notes on AI, finance, technology, business and politics, reviewed before they are published.</p></div><nav aria-labelledby="foot-read"><h2 id="foot-read">Read</h2><ul><li><a href="/agora-the-news-tracker/ai/">AI</a></li><li><a href="/agora-the-news-tracker/finance/">Finance</a></li><li><a href="/agora-the-news-tracker/technology/">Technology</a></li><li><a href="/agora-the-news-tracker/business/">Business</a></li><li><a href="/agora-the-news-tracker/politics/">Politics</a></li><li><a href="/agora-the-news-tracker/diary/">Diary</a></li><li><a href="/agora-the-news-tracker/topics/">Topics</a></li></ul></nav><nav aria-labelledby="foot-agora"><h2 id="foot-agora">Agora</h2><ul><li><a href="/agora-the-news-tracker/about/">About</a></li><li><a href="/agora-the-news-tracker/guide/">Guide</a></li><li><a href="/agora-the-news-tracker/search/">Search</a></li><li><a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></li></ul></nav></div></footer><script>
+      (function () {
+        var root = document.documentElement;
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        function effective() {
+          var t = root.getAttribute('data-theme');
+          if (t) return t;
+          return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        function label() {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          btn.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+        }
+        btn.addEventListener('click', function () {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          try { localStorage.setItem('agora-theme', next); } catch (e) {}
+          label();
+        });
+        label();
+      })();
+      (function () {
+        // Cmd+K / Ctrl+K focuses the search field.
+        var input = document.getElementById('site-search');
+        var key = document.getElementById('search-key');
+        if (!input) return;
+        var mac = /Mac|iPhone|iPad/.test(navigator.platform || '');
+        if (key) key.textContent = mac ? '⌘K' : 'Ctrl K';
+        document.addEventListener('keydown', function (e) {
+          if ((e.metaKey || e.ctrlKey) && (e.key === 'k' || e.key === 'K')) {
+            e.preventDefault();
+            input.focus();
+            input.select();
+          }
+        });
+      })();
+    </script></body></html>
