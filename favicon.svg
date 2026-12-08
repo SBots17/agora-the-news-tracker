@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Agora logo: one source for the site, the admin console and the Dock icon (portal design §5f) -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#232d35"/>
+      <stop offset="1" stop-color="#151b20"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="22.5" fill="url(#tile)"/>
+  <path d="M48.8 22H51.2L75 78H64.5L50 40.4L30.5 78H25Z" fill="#f4f7f9"/>
+  <rect x="20" y="57" width="60" height="5" rx="2.5" fill="#7fb6dc"/>
+</svg>
