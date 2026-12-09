@@ -1,0 +1,234 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Floorplan: Understand an AI-Built Codebase Without Reading Code · Agora</title><meta name="description" content="A walkthrough of Floorplan, a free MIT-licensed plugin for Claude Code and Codex that draws a clickable, plain-English map of an app's parts, files, endpoints and screens, highlights what an agent just changed, and runs a basic security health check. Most feature and privacy claims match the project's own docs; a few specifics (a 150-file threshold, a 31-second showcase answer) could not be found there."><link rel="canonical" href="https://sbots17.github.io/agora-the-news-tracker/videos/floorplan-understand-an-ai-built-codebase-without-reading-code/"><meta name="color-scheme" content="light dark"><link rel="icon" href="/agora-the-news-tracker/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/agora-the-news-tracker/apple-touch-icon.png"><link rel="alternate" type="application/rss+xml" title="Agora — all items" href="/agora-the-news-tracker/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Piazzolla:opsz,wght@8..30,400..700&family=Noto+Sans+Mono:wght@400;500&display=swap"><script>
+      (function () {
+        try {
+          var t = localStorage.getItem('agora-theme');
+          if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/agora-the-news-tracker/_astro/Base.BtSqSF7Q.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="topbar"><div class="wrap"><a class="brand" href="/agora-the-news-tracker/"><img class="brand-mark" src="/agora-the-news-tracker/favicon.svg" alt="" width="34" height="34"><span class="brand-name">Agora</span></a><nav class="streams-nav" aria-label="Main"><ul><li><a href="/agora-the-news-tracker/ai/">AI</a></li><li><a href="/agora-the-news-tracker/finance/">Finance</a></li><li><a href="/agora-the-news-tracker/technology/">Technology</a></li><li><a href="/agora-the-news-tracker/business/">Business</a></li><li><a href="/agora-the-news-tracker/politics/">Politics</a></li><li><a href="/agora-the-news-tracker/cosmos/">Cosmos</a></li><li><a href="/agora-the-news-tracker/diary/">Diary</a></li><li><a href="/agora-the-news-tracker/topics/">Topics</a></li><li class="nav-extra"><a href="/agora-the-news-tracker/about/">About</a></li></ul></nav><div class="tools"><a class="icon-btn search-link" href="/agora-the-news-tracker/search/" aria-label="Search"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"></circle><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.6"></path></svg></a><form class="search" role="search" action="/agora-the-news-tracker/search/" method="get"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.8"></circle><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.8"></path></svg><label class="visually-hidden" for="site-search">Search the analyses</label><input id="site-search" name="q" type="search" placeholder="Search" autocomplete="off"><kbd aria-hidden="true" id="search-key">⌘K</kbd></form><button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button><a class="btn btn-primary" href="/agora-the-news-tracker/rss.xml">Subscribe</a><a class="btn btn-ghost guide-btn" href="/agora-the-news-tracker/guide/">Guide</a><details class="more-menu"><summary class="icon-btn" aria-label="More pages"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></summary><ul><li><a href="/agora-the-news-tracker/about/">About</a></li><li><a href="/agora-the-news-tracker/guide/">Guide</a></li><li><a href="/agora-the-news-tracker/search/">Search</a></li><li><a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></li></ul></details></div></div></header><main id="main"><div class="wrap"><article class="entry" data-pagefind-body><header class="entry-head"><p class="kicker"><span>Video</span> · <a href="/agora-the-news-tracker/ai/" data-pagefind-filter="category">AI</a></p><h1>Floorplan: Understand an AI-Built Codebase Without Reading Code</h1><p class="dek">A walkthrough of Floorplan, a free MIT-licensed plugin for Claude Code and Codex that draws a clickable, plain-English map of an app&#39;s parts, files, endpoints and screens, highlights what an agent just changed, and runs a basic security health check. Most feature and privacy claims match the project&#39;s own docs; a few specifics (a 150-file threshold, a 31-second showcase answer) could not be found there.</p><figure class="entry-figure"><a href="https://www.youtube.com/watch?v=VpTGjtykbYs" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/VpTGjtykbYs/maxresdefault.jpg" alt="Watch “Floorplan: Understand an AI-Built Codebase Without Reading Code” on YouTube (opens in a new tab)" width="1280" height="720" referrerpolicy="no-referrer" data-pagefind-meta="image[src], image_alt[alt]"></a><figcaption class="credit meta">Video: <a href="https://www.youtube.com/watch?v=VpTGjtykbYs" target="_blank" rel="noopener noreferrer">AI Stack Engineer</a> · 14:44 · <time datetime="2026-12-09">2026-12-09</time></figcaption></figure><ul class="tags" aria-label="Tags"><li>Floorplan</li><li>Claude Code</li><li>Codex</li><li>vibe coding</li><li>code visualisation</li><li>AI app security</li><li>open source</li></ul><p class="topic-links meta">Topics: <a href="/agora-the-news-tracker/topics/ai-coding-agents/">AI coding agents</a></p></header><div class="prose"><p>The AI Stack Engineer channel presents Floorplan, an open-source plugin by Hayden Smith (GitHub <code>haydenschmitty</code>) that turns a codebase into an interactive architecture map written in plain English. The pitch targets people who let coding agents write most of their software: after a session ends, the agent’s understanding of how the app is wired disappears, and the owner is left approving diffs they cannot judge. Floorplan’s answer is a persistent, self-updating map plus a “Health” check for typical mistakes in AI-built apps. The video is a feature tour, close to a product demo, with no independent testing; it is useful as an overview, and most of what it says matches the project’s documentation.</p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li>The problem and the pitch</li>
+<li>What the map does</li>
+<li>The Health check and Blueprints</li>
+<li>How it works, install and privacy</li>
+<li>The Brewline demo and stated limits</li>
+<li>Key takeaways</li>
+<li>Claims checked</li>
+<li>Sources &amp; further reading</li>
+<li>Timestamp index</li>
+</ul>
+<h2 id="the-problem-and-the-pitch">The problem and the pitch</h2>
+<p>The video opens with a familiar scenario: an agent adds one feature, touches 11 files, and something unrelated (login, a payment webhook) breaks, while the owner no longer knows which screen calls which endpoint (<a href="https://youtu.be/VpTGjtykbYs?t=0">0:00</a>). Floorplan is offered as a “live, clickable map” that survives between sessions (<a href="https://youtu.be/VpTGjtykbYs?t=31">0:31</a>). It is MIT licensed, free, and runs on an existing Claude or ChatGPT plan without separate API keys (<a href="https://youtu.be/VpTGjtykbYs?t=63">1:03</a>).</p>
+<p>The narrator places it against two similar tools (<a href="https://youtu.be/VpTGjtykbYs?t=94">1:34</a>): Archify, described as a diagram for docs or talks, and Understand Anything, which builds a deep, function-level knowledge graph of large codebases. Floorplan’s angle is “how does the app I own work and what should I worry about?”, a working map with a safety check rather than a presentation diagram.</p>
+<h2 id="what-the-map-does">What the map does</h2>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>What the video says</th>
+<th>Timestamp</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zoom levels</td>
+<td>Whole app → part → file group → file → endpoints; each card shows what it uses and what uses it, with outside services (Stripe, databases) as pills</td>
+<td><a href="https://youtu.be/VpTGjtykbYs?t=125">2:05</a></td>
+</tr>
+<tr>
+<td>Plain English</td>
+<td>Labels like “takes card payments at checkout” instead of “Stripe API wrapper”; one switch flips to a developer view</td>
+<td><a href="https://youtu.be/VpTGjtykbYs?t=156">2:36</a></td>
+</tr>
+<tr>
+<td>Real connections</td>
+<td>Follows imports and matches each frontend request to its server endpoint, across separate repos</td>
+<td><a href="https://youtu.be/VpTGjtykbYs?t=187">3:07</a></td>
+</tr>
+<tr>
+<td>Start from a screen</td>
+<td>Pick a page (e.g. checkout) and see components, requests, server code, data and services behind it</td>
+<td><a href="https://youtu.be/VpTGjtykbYs?t=187">3:07</a></td>
+</tr>
+<tr>
+<td>Ask the map</td>
+<td>Plain-language questions return a mini map and numbered walkthrough</td>
+<td><a href="https://youtu.be/VpTGjtykbYs?t=219">3:39</a></td>
+</tr>
+<tr>
+<td>Recent work</td>
+<td>Cards the agent changed light up green with a note on why</td>
+<td><a href="https://youtu.be/VpTGjtykbYs?t=310">5:10</a></td>
+</tr>
+<tr>
+<td>Extras</td>
+<td>1-minute tour, search, phone layout, export to one HTML file</td>
+<td><a href="https://youtu.be/VpTGjtykbYs?t=341">5:41</a></td>
+</tr>
+</tbody>
+</table>
+<p>The cross-repo request-to-endpoint matching is the feature the narrator singles out as most useful. The “Recent work” layer addresses the opening problem directly: it puts the request, a summary and every touched part on one board.</p>
+<h2 id="the-health-check-and-blueprints">The Health check and Blueprints</h2>
+<p>The Health check (<a href="https://youtu.be/VpTGjtykbYs?t=249">4:09</a>) looks for five classic risks in AI-built apps: secret keys in code or exposed to the browser through public build variables (Vite, Next.js), Supabase tables without row-level security, open Firebase rules, Stripe webhooks that do not verify Stripe’s signature, and data-changing endpoints with no sign-in. It also flags unused files and files over about 1,000 lines. Each finding comes with a ready-to-paste fix prompt naming files and lines (<a href="https://youtu.be/VpTGjtykbYs?t=279">4:39</a>). Both the video and the docs stress that it is “a check, not a security audit”. This is the right framing: these are well-known, pattern-detectable issues (Supabase, Stripe and Vite all document the underlying risks), not a substitute for a review.</p>
+<p>Blueprints (<a href="https://youtu.be/VpTGjtykbYs?t=341">5:41</a>) apply the same map to software that does not exist yet: feed it a PRD, spec or description and it draws dashed “planned” cards, a review of open decisions (e.g. endpoints with no access rule), and per-part “build this with Claude” prompts. Once code exists, the blueprint can be remapped against the real code (<a href="https://youtu.be/VpTGjtykbYs?t=401">6:41</a>).</p>
+<h2 id="how-it-works-install-and-privacy">How it works, install and privacy</h2>
+<p>Installation needs Node.js 18+ and Claude Code or Codex, via two <code>plugin marketplace</code> / <code>plugin install</code> commands, or the Codex plugin UI (<a href="https://youtu.be/VpTGjtykbYs?t=401">6:41</a>). You then ask for “a floor plan of this app” and later “update the floor plan” (<a href="https://youtu.be/VpTGjtykbYs?t=464">7:44</a>).</p>
+<p>The pipeline (<a href="https://youtu.be/VpTGjtykbYs?t=496">8:16</a>) splits mechanical and AI work. Zero-dependency Node scripts scan files, imports, endpoints and requests at no token cost. The agent then reads READMEs and entry points, writes <code>architecture.json</code>, and describes every file, with secrets masked. A build step validates and links everything into <code>graph.json</code> and a self-contained <code>index.html</code>. Per-file fingerprints keep updates incremental (<a href="https://youtu.be/VpTGjtykbYs?t=558">9:18</a>). The docs confirm the honest caveat the video quotes: “pattern matching, not a compiler”, so some links will be missed and can be added by hand (<a href="https://youtu.be/VpTGjtykbYs?t=588">9:48</a>).</p>
+<p>On privacy (<a href="https://youtu.be/VpTGjtykbYs?t=618">10:18</a>), the claims match the docs: everything runs locally, the server listens only on <code>127.0.0.1</code>, questions use read-only tools, there is no analytics, and nothing Floorplan creates is committed. A dedicated “Is it safe to install?” page lists what it runs. One nuance the video omits is that the README also mentions an optional “Floorplan Cloud” waitlist, the only thing that sends data (your email).</p>
+<h2 id="the-brewline-demo-and-stated-limits">The Brewline demo and stated limits</h2>
+<p>The live demo maps “Brewline”, a fictional coffee-subscription business with a shop, staff app, server, background jobs, Stripe, Shippo, SendGrid and PostgreSQL (<a href="https://youtu.be/VpTGjtykbYs?t=681">11:21</a>). The narrator reports 59 files, 718 lines and 22 endpoints, two important health issues (a hard-coded secret and an unprotected renewal endpoint), and a ten-card “gift subscription” change that even warns the database migration must run first (<a href="https://youtu.be/VpTGjtykbYs?t=713">11:53</a>). The demo page describes itself as a scripted illustration, so it shows the interface, not performance on a real codebase. 718 lines across 59 files is a very small sample app.</p>
+<p>Limits stated in the video (<a href="https://youtu.be/VpTGjtykbYs?t=807">13:27</a>): the first map takes minutes and uses plan quota, messy codebases produce messy maps, health can flag deliberate choices, and the exported HTML has no Ask bar. Missing from the video: any measure of how often connections are missed on real projects, or how the tool performs on large monorepos.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Floorplan targets owners of AI-written apps, not developers: plain-English cards, screen-first navigation and a green “what changed” layer.</li>
+<li>Its most practical pieces are cross-repo frontend-to-endpoint matching and the per-change “Recent work” summary, which make agent diffs easier to review.</li>
+<li>The Health check covers real, common mistakes (exposed keys, Supabase RLS off, unsigned Stripe webhooks, unauthenticated endpoints), but it is a check, not an audit.</li>
+<li>Feature, install and privacy claims match the project docs. The 150-file threshold and the 31-second showcase figure could not be found.</li>
+<li>The demo is a small, scripted sample app. There is no independent evidence of accuracy on large real-world codebases.</li>
+</ul>
+<h2 id="claims-checked">Claims checked</h2>
+<table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Verdict</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Floorplan is free, open source, MIT licensed and needs no API keys (<a href="https://youtu.be/VpTGjtykbYs?t=63">1:03</a>)</td>
+<td>Verified</td>
+<td>The README shows the MIT license and says it “runs on the plan you already have, with no API keys” (<a href="https://github.com/haydenschmitty/floorplan">GitHub</a>)</td>
+</tr>
+<tr>
+<td>Requires Node.js 18+ and Claude Code or Codex; installed with <code>plugin marketplace add</code> + <code>plugin install floorplan@floorplan</code> (<a href="https://youtu.be/VpTGjtykbYs?t=401">6:41</a>)</td>
+<td>Verified</td>
+<td>The README install section has the same commands for both tools (<a href="https://github.com/haydenschmitty/floorplan">GitHub</a>)</td>
+</tr>
+<tr>
+<td>Reads TypeScript, Python, Go, Rust, Java, C#, PHP plus Shopify themes (<a href="https://youtu.be/VpTGjtykbYs?t=558">9:18</a>)</td>
+<td>Refined</td>
+<td>The docs list more: JavaScript, Kotlin, Scala, Swift, Groovy, Vue/Svelte/Astro files, and lighter support for others (<a href="https://github.com/haydenschmitty/floorplan/blob/main/docs/how-it-works.md">how-it-works</a>)</td>
+</tr>
+<tr>
+<td>Splits work across parallel helpers on projects over ~150 files (<a href="https://youtu.be/VpTGjtykbYs?t=526">8:46</a>)</td>
+<td>Unverified</td>
+<td>The docs say only “on large projects” and give no file count (<a href="https://github.com/haydenschmitty/floorplan/blob/main/docs/how-it-works.md">how-it-works</a>)</td>
+</tr>
+<tr>
+<td>Health flags files over about 1,000 lines and unused files (<a href="https://youtu.be/VpTGjtykbYs?t=279">4:39</a>)</td>
+<td>Verified</td>
+<td>“Using the map” flags files “over about 1,000 lines” and unused files (<a href="https://github.com/haydenschmitty/floorplan/blob/main/docs/using-the-map.md">docs</a>)</td>
+</tr>
+<tr>
+<td>Connection detection is “pattern matching, not a compiler” (<a href="https://youtu.be/VpTGjtykbYs?t=588">9:48</a>)</td>
+<td>Verified</td>
+<td>Stated verbatim in the docs (<a href="https://github.com/haydenschmitty/floorplan/blob/main/docs/how-it-works.md">how-it-works</a>)</td>
+</tr>
+<tr>
+<td>Local server accepts only local connections; questions use read-only tools; no analytics (<a href="https://youtu.be/VpTGjtykbYs?t=648">10:48</a>)</td>
+<td>Verified</td>
+<td>The server listens on <code>127.0.0.1</code> only; “no analytics or telemetry” (<a href="https://github.com/haydenschmitty/floorplan/blob/main/docs/privacy-and-security.md">privacy doc</a>)</td>
+</tr>
+<tr>
+<td>No hooks, no MCP servers, no downloads; nothing committed to git (<a href="https://youtu.be/VpTGjtykbYs?t=648">10:48</a>)</td>
+<td>Verified</td>
+<td>The privacy doc says “Nothing Floorplan creates is committed” and links to the “Is it safe” page, which lists no hooks, MCP servers or downloads (<a href="https://github.com/haydenschmitty/floorplan/blob/main/docs/privacy-and-security.md">privacy doc</a>)</td>
+</tr>
+<tr>
+<td>Everything runs locally, nothing leaves your machine (<a href="https://youtu.be/VpTGjtykbYs?t=310">5:10</a>)</td>
+<td>Missing context</td>
+<td>The README also mentions an optional Floorplan Cloud waitlist that sends your email if you join, and questions still go through your Claude/OpenAI account (<a href="https://github.com/haydenschmitty/floorplan">GitHub</a>)</td>
+</tr>
+<tr>
+<td>Exported HTML is a viewer without the Ask bar (<a href="https://youtu.be/VpTGjtykbYs?t=807">13:27</a>)</td>
+<td>Verified</td>
+<td>The export omits the Ask bar and the fix/build buttons (<a href="https://github.com/haydenschmitty/floorplan/blob/main/docs/using-the-map.md">docs</a>)</td>
+</tr>
+<tr>
+<td>Official showcase: Claude Code answered in 31 seconds and found two bugs (<a href="https://youtu.be/VpTGjtykbYs?t=219">3:39</a>)</td>
+<td>Unverified</td>
+<td>Not found in the README or the docs index</td>
+</tr>
+<tr>
+<td>Demo app “Brewline”: 59 files, 718 lines, 22 endpoints (<a href="https://youtu.be/VpTGjtykbYs?t=681">11:21</a>)</td>
+<td>Refined</td>
+<td>The demo is a scripted Brewline illustration. The figures could not be read from the page when fetched (<a href="https://haydenschmitty.github.io/floorplan-demo/">demo</a>)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="sources--further-reading">Sources &amp; further reading</h2>
+<ul>
+<li><a href="https://github.com/haydenschmitty/floorplan">haydenschmitty/floorplan on GitHub</a>: the repo README with install steps, features and license</li>
+<li><a href="https://github.com/haydenschmitty/floorplan/blob/main/docs/README.md">Floorplan docs index</a>: guides including “Is it safe to install?” and unattended/CI mode</li>
+<li><a href="https://github.com/haydenschmitty/floorplan/blob/main/docs/how-it-works.md">How it works</a>: scan, AI and build pipeline, supported languages and frameworks</li>
+<li><a href="https://github.com/haydenschmitty/floorplan/blob/main/docs/using-the-map.md">Using the map</a>: Health check, Recent work, Blueprints, export</li>
+<li><a href="https://github.com/haydenschmitty/floorplan/blob/main/docs/privacy-and-security.md">Privacy and security</a>: local server, read-only questions, no telemetry</li>
+<li><a href="https://haydenschmitty.github.io/floorplan-demo/">Floorplan live demo (Brewline)</a>: the scripted sample map</li>
+<li><a href="https://github.com/Egonex-AI/Understand-Anything">Understand Anything</a>: one of the comparable tools mentioned, a knowledge-graph plugin for large codebases</li>
+<li><a href="https://supabase.com/docs/guides/database/postgres/row-level-security">Supabase: Row Level Security</a>: why tables without RLS are exposed</li>
+<li><a href="https://docs.stripe.com/webhooks#verify-events">Stripe: verify webhook signatures</a>: background on the “fake payment event” risk</li>
+<li><a href="https://vite.dev/guide/env-and-mode">Vite: env variables and modes</a>: <code>VITE_</code> variables are shipped to the browser</li>
+</ul>
+<h2 id="timestamp-index">Timestamp index</h2>
+<ul>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=0">0:00</a> The problem: agents change code you can’t follow</li>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=31">0:31</a> What Floorplan is</li>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=94">1:34</a> Who it is for; comparison with Archify and Understand Anything</li>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=125">2:05</a> Zoom levels and plain-English cards</li>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=187">3:07</a> Real connections, cross-repo matching, start from a screen</li>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=219">3:39</a> Ask the map</li>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=249">4:09</a> Health check</li>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=310">5:10</a> Recent work (green layer)</li>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=341">5:41</a> Extras and Blueprints</li>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=401">6:41</a> Installation in Claude Code and Codex</li>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=464">7:44</a> Prompts to use</li>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=496">8:16</a> How it works under the hood</li>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=558">9:18</a> Supported languages and frameworks</li>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=618">10:18</a> What it adds to your project; privacy</li>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=681">11:21</a> Live demo: Brewline</li>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=807">13:27</a> Limits</li>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=838">13:58</a> Who should use it</li>
+<li><a href="https://youtu.be/VpTGjtykbYs?t=868">14:28</a> The bigger point</li>
+</ul>
+<p><em>Basis: AI-assisted analysis of the video; claims checked against the linked sources.</em></p>
+</div><p class="entry-note" data-pagefind-ignore>AI-assisted analysis; claims checked against the linked sources.</p></article></div></main><footer class="site-footer"><div class="wrap"><div><p class="foot-brand">Agora</p><p>An Agentic News Diary. AI-assisted notes on AI, finance, technology, business and politics, reviewed before they are published.</p></div><nav aria-labelledby="foot-read"><h2 id="foot-read">Read</h2><ul><li><a href="/agora-the-news-tracker/ai/">AI</a></li><li><a href="/agora-the-news-tracker/finance/">Finance</a></li><li><a href="/agora-the-news-tracker/technology/">Technology</a></li><li><a href="/agora-the-news-tracker/business/">Business</a></li><li><a href="/agora-the-news-tracker/politics/">Politics</a></li><li><a href="/agora-the-news-tracker/cosmos/">Cosmos</a></li><li><a href="/agora-the-news-tracker/diary/">Diary</a></li><li><a href="/agora-the-news-tracker/topics/">Topics</a></li></ul></nav><nav aria-labelledby="foot-agora"><h2 id="foot-agora">Agora</h2><ul><li><a href="/agora-the-news-tracker/about/">About</a></li><li><a href="/agora-the-news-tracker/guide/">Guide</a></li><li><a href="/agora-the-news-tracker/search/">Search</a></li><li><a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></li></ul></nav></div></footer><script>
+      (function () {
+        var root = document.documentElement;
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        function effective() {
+          var t = root.getAttribute('data-theme');
+          if (t) return t;
+          return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        function label() {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          btn.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+        }
+        btn.addEventListener('click', function () {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          try { localStorage.setItem('agora-theme', next); } catch (e) {}
+          label();
+        });
+        label();
+      })();
+      (function () {
+        // Cmd+K / Ctrl+K focuses the search field.
+        var input = document.getElementById('site-search');
+        var key = document.getElementById('search-key');
+        if (!input) return;
+        var mac = /Mac|iPhone|iPad/.test(navigator.platform || '');
+        if (key) key.textContent = mac ? '⌘K' : 'Ctrl K';
+        document.addEventListener('keydown', function (e) {
+          if ((e.metaKey || e.ctrlKey) && (e.key === 'k' || e.key === 'K')) {
+            e.preventDefault();
+            input.focus();
+            input.select();
+          }
+        });
+      })();
+    </script></body></html>

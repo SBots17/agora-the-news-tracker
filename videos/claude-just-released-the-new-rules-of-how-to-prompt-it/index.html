@@ -1,0 +1,216 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Claude Just Released the New Rules of How to Prompt it · Agora</title><meta name="description" content="Nate Herk reads through Anthropic's &quot;Unhobbling agent harnesses&quot; post (Lance Martin, 8 Dec 2026): verification rituals, per-step reviewers, forced sub-agents and all-caps boosters made Claude more expensive on a toy benchmark, with no accuracy gain. He runs the new prompt audit on his own Claude Code setup. The headline percentages match the post, but the budget and audit-command details are slightly off, and all figures come from Anthropic's own small, planted benchmark."><link rel="canonical" href="https://sbots17.github.io/agora-the-news-tracker/videos/claude-just-released-the-new-rules-of-how-to-prompt-it/"><meta name="color-scheme" content="light dark"><link rel="icon" href="/agora-the-news-tracker/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/agora-the-news-tracker/apple-touch-icon.png"><link rel="alternate" type="application/rss+xml" title="Agora — all items" href="/agora-the-news-tracker/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Piazzolla:opsz,wght@8..30,400..700&family=Noto+Sans+Mono:wght@400;500&display=swap"><script>
+      (function () {
+        try {
+          var t = localStorage.getItem('agora-theme');
+          if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/agora-the-news-tracker/_astro/Base.BtSqSF7Q.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="topbar"><div class="wrap"><a class="brand" href="/agora-the-news-tracker/"><img class="brand-mark" src="/agora-the-news-tracker/favicon.svg" alt="" width="34" height="34"><span class="brand-name">Agora</span></a><nav class="streams-nav" aria-label="Main"><ul><li><a href="/agora-the-news-tracker/ai/">AI</a></li><li><a href="/agora-the-news-tracker/finance/">Finance</a></li><li><a href="/agora-the-news-tracker/technology/">Technology</a></li><li><a href="/agora-the-news-tracker/business/">Business</a></li><li><a href="/agora-the-news-tracker/politics/">Politics</a></li><li><a href="/agora-the-news-tracker/cosmos/">Cosmos</a></li><li><a href="/agora-the-news-tracker/diary/">Diary</a></li><li><a href="/agora-the-news-tracker/topics/">Topics</a></li><li class="nav-extra"><a href="/agora-the-news-tracker/about/">About</a></li></ul></nav><div class="tools"><a class="icon-btn search-link" href="/agora-the-news-tracker/search/" aria-label="Search"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"></circle><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.6"></path></svg></a><form class="search" role="search" action="/agora-the-news-tracker/search/" method="get"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.8"></circle><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.8"></path></svg><label class="visually-hidden" for="site-search">Search the analyses</label><input id="site-search" name="q" type="search" placeholder="Search" autocomplete="off"><kbd aria-hidden="true" id="search-key">⌘K</kbd></form><button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button><a class="btn btn-primary" href="/agora-the-news-tracker/rss.xml">Subscribe</a><a class="btn btn-ghost guide-btn" href="/agora-the-news-tracker/guide/">Guide</a><details class="more-menu"><summary class="icon-btn" aria-label="More pages"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></summary><ul><li><a href="/agora-the-news-tracker/about/">About</a></li><li><a href="/agora-the-news-tracker/guide/">Guide</a></li><li><a href="/agora-the-news-tracker/search/">Search</a></li><li><a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></li></ul></details></div></div></header><main id="main"><div class="wrap"><article class="entry" data-pagefind-body><header class="entry-head"><p class="kicker"><span>Video</span> · <a href="/agora-the-news-tracker/ai/" data-pagefind-filter="category">AI</a></p><h1>Claude Just Released the New Rules of How to Prompt it</h1><p class="dek">Nate Herk reads through Anthropic&#39;s &quot;Unhobbling agent harnesses&quot; post (Lance Martin, 8 Dec 2026): verification rituals, per-step reviewers, forced sub-agents and all-caps boosters made Claude more expensive on a toy benchmark, with no accuracy gain. He runs the new prompt audit on his own Claude Code setup. The headline percentages match the post, but the budget and audit-command details are slightly off, and all figures come from Anthropic&#39;s own small, planted benchmark.</p><figure class="entry-figure"><a href="https://www.youtube.com/watch?v=QvQciQvf9Zo" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/QvQciQvf9Zo/maxresdefault.jpg" alt="Watch “Claude Just Released the New Rules of How to Prompt it” on YouTube (opens in a new tab)" width="1280" height="720" referrerpolicy="no-referrer" data-pagefind-meta="image[src], image_alt[alt]"></a><figcaption class="credit meta">Video: <a href="https://www.youtube.com/watch?v=QvQciQvf9Zo" target="_blank" rel="noopener noreferrer">Nate Herk | AI Automation</a> · 14:05 · <time datetime="2026-12-09">2026-12-09</time></figcaption></figure><ul class="tags" aria-label="Tags"><li>Anthropic</li><li>Claude Code</li><li>Opus 5.5</li><li>agent harnesses</li><li>prompt engineering</li><li>sub-agents</li><li>Nate Herk</li></ul><p class="topic-links meta">Topics: <a href="/agora-the-news-tracker/topics/ai-coding-agents/">AI coding agents</a></p></header><div class="prose"><p>Nate Herk walks through Anthropic’s blog post <em>Unhobbling agent harnesses</em>, mostly reading it aloud and adding his own reading. The post argues that scaffolding built for weaker models now gets in the way of newer ones. The main examples are “double-check” rituals, a reviewer on every step, required sub-agent teams, emphatic IMPORTANT/MUST wording and token budgets sized too small. On Anthropic’s support-desk benchmark these raised cost per ticket by 11–89% with no gain in accuracy. Herk runs the post’s audit command on his own Claude Code setup and lists what he will change. The video matters to anyone keeping a long CLAUDE.md or set of skills. Its numbers track the post closely, but they come from a toy benchmark that Anthropic itself calls illustrative.</p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li>The core argument: get out of Claude’s way</li>
+<li>The anti-patterns and their measured cost</li>
+<li>Running the audit on a real setup</li>
+<li>Budgets, time and effort</li>
+<li>Herk’s interpretation vs. the source</li>
+</ul>
+<h2 id="the-core-argument-get-out-of-claudes-way">The core argument: get out of Claude’s way</h2>
+<p>Herk opens (<a href="https://youtu.be/QvQciQvf9Zo?t=31">0:31</a>) with the post’s framing: a harness has to balance adding structure against “getting out of Claude’s way.” As models improve, instructions written for older ones over-constrain them. He compares this to shouting play calls at a prodigy athlete. He ties it to Boris Cherny’s advice to delete instructions roughly every six months (<a href="https://youtu.be/QvQciQvf9Zo?t=92">1:32</a>). He says he has never wiped his setup completely and instead re-tests his skills whenever a new model ships.</p>
+<p>The post’s strongest example is one Herk does not mention: for Opus 5 and Fable 5, Claude Code cut more than 80% of its own system prompt with no measurable loss on coding evals.</p>
+<h2 id="the-anti-patterns-and-their-measured-cost">The anti-patterns and their measured cost</h2>
+<table>
+<thead>
+<tr>
+<th>Anti-pattern</th>
+<th>Video</th>
+<th>What the post reports (Opus 5.5, toy support desk)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Verification ritual (“double check”)</td>
+<td><a href="https://youtu.be/QvQciQvf9Zo?t=184">3:04</a>: 23% more expensive</td>
+<td>+23% (1.59¢ → 1.95¢ per ticket), no accuracy gain</td>
+</tr>
+<tr>
+<td>Reviewer after every tool call</td>
+<td><a href="https://youtu.be/QvQciQvf9Zo?t=245">4:05</a>: 89%</td>
+<td>+89% (1.81¢ → 3.42¢)</td>
+</tr>
+<tr>
+<td>Required specialist sub-agent</td>
+<td><a href="https://youtu.be/QvQciQvf9Zo?t=523">8:43</a>: “costs more”; audit cites 55%</td>
+<td>+55% (1.63¢ → 2.52¢); Claude repeated the same lookups</td>
+</tr>
+<tr>
+<td>Boosters (“be extra careful”, all caps)</td>
+<td><a href="https://youtu.be/QvQciQvf9Zo?t=644">10:44</a>: “more expensive”</td>
+<td>+11% (1.59¢ → 1.77¢)</td>
+</tr>
+<tr>
+<td>Undersized token budget</td>
+<td><a href="https://youtu.be/QvQciQvf9Zo?t=584">9:44</a>: 6k tokens, 41% resolved</td>
+<td>41% of the <em>last five</em> tickets per shift vs. 100% with a 40k budget</td>
+</tr>
+</tbody>
+</table>
+<p>Herk’s main qualification is useful, and the post supports it. He says “remove verification” does not mean dropping your own quality bar (<a href="https://youtu.be/QvQciQvf9Zo?t=153">2:33</a>). It means dropping vague, repeated checks at every step and keeping one specific check against clear completion criteria at the end. The post’s guidance says the same: check finished work against clear criteria, send specific failures back, and limit retries.</p>
+<h2 id="running-the-audit-on-a-real-setup">Running the audit on a real setup</h2>
+<p>At <a href="https://youtu.be/QvQciQvf9Zo?t=399">6:39</a> Herk runs the audit on his own Claude Code setup and goes through the results (<a href="https://youtu.be/QvQciQvf9Zo?t=430">7:10</a>):</p>
+<ul>
+<li><strong>Clean:</strong> no “double check” lines, no think-step-by-step, no all-caps MUST/NEVER, and no broken paths in CLAUDE.md.</li>
+<li><strong>Flagged:</strong> three skills always split work across sub-agents (the 55% pattern).</li>
+<li><strong>Flagged:</strong> 33 skill descriptions are longer than 500 characters.</li>
+<li><strong>Flagged:</strong> one-line “lessons” at the bottom of CLAUDE.md load in every session. The audit suggests moving them into the relevant skill or into a deterministic check.</li>
+</ul>
+<p>He calls it a “doctor prompt audit and a doctor harness audit”. The post actually lists three commands: <code>/doctor prompt-audit</code> in Claude Code (for CLAUDE.md and skills), and <code>/claude-api prompt-audit</code> and <code>/claude-api harness-audit</code> for custom harnesses. On their own planted anti-patterns, Anthropic says the audits cut cost per ticket by about 23%.</p>
+<h2 id="budgets-time-and-effort">Budgets, time and effort</h2>
+<ul>
+<li><strong>Token budgets</strong> (<a href="https://youtu.be/QvQciQvf9Zo?t=548">9:08</a>): a budget that is too small makes Claude stop early. In the post, the 6k countdown left Claude writing hand-off notes that nothing picked up. Herk reads the chart as showing the budget was efficient: “almost half of the resolution with … less than half the budget”. The post does not draw that conclusion. Its advice is to show Claude the <em>real</em> limits and keep hard caps only as backstops.</li>
+<li><strong>Time</strong> (<a href="https://youtu.be/QvQciQvf9Zo?t=614">10:14</a>): the post says Opus 5.5 is “highly responsive to elapsed time” when the harness shows it, so a real deadline helps it pace work and parallelise sub-agents. Herk adds his own caveat: going faster can cost quality or tokens.</li>
+<li><strong>Effort before instructions</strong> (<a href="https://youtu.be/QvQciQvf9Zo?t=705">11:45</a>): if output looks shallow, raise the <code>effort</code> setting before adding instructions. Herk admits he usually adds instructions first.</li>
+<li><strong>Determinism</strong> (<a href="https://youtu.be/QvQciQvf9Zo?t=767">12:47</a>): Herk adds his own point. If the steps really must run in a fixed order, the job may belong in a script rather than an agent loop.</li>
+</ul>
+<h2 id="herks-interpretation-vs-the-source">Herk’s interpretation vs. the source</h2>
+<p>The figures he reads out are accurate. He leaves out important caveats:</p>
+<ul>
+<li>The benchmark is Anthropic’s own small toy support desk, and the anti-patterns were planted by Anthropic.</li>
+<li>The post itself calls the audit results illustrative and tells readers to run evals before and after any change.</li>
+<li>An independent rerun on seven models (Sulat) found that the “double check” cost reproduced (+30–39% tokens), but the 11% booster effect did not (under 4%).</li>
+</ul>
+<p>The video title (“new rules of how to prompt it”) overstates things. This is a blog post with guidance, not a change to Claude’s rules or behaviour.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Anthropic’s post argues that scaffolding written for older models (rituals, per-step reviewers, forced sub-agents, boosters, tight budgets) now adds cost without improving accuracy on Opus 5.5.</li>
+<li>The reported cost increases are +23% (verification ritual), +89% (per-tool-call reviewer), +55% (required specialist sub-agent) and +11% (boosters). All come from a small, self-run toy benchmark.</li>
+<li>Keep verification, but make it one specific check against completion criteria at the end, not vague double-checking at every step.</li>
+<li>Show Claude the real token and time limits. An undersized budget makes it stop early.</li>
+<li>If output looks shallow, try more effort before more instructions. Re-audit your harness when the model changes (<code>/doctor prompt-audit</code> in Claude Code).</li>
+</ul>
+<h2 id="claims-checked">Claims checked</h2>
+<table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Verdict</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claude released a new post on agent harness anti-patterns, about an 8-minute read (<a href="https://youtu.be/QvQciQvf9Zo?t=0">0:00</a>)</td>
+<td>Verified</td>
+<td>“Unhobbling agent harnesses”, Lance Martin, 8 Dec 2026, 8 min read: <a href="https://claude.dev/blog/unhobbling-agent-harnesses/">claude.dev</a></td>
+</tr>
+<tr>
+<td>Starting with Opus 5, models check their work without being asked (<a href="https://youtu.be/QvQciQvf9Zo?t=122">2:02</a>)</td>
+<td>Verified</td>
+<td>The post says this began with the Opus 5 release: <a href="https://claude.dev/blog/unhobbling-agent-harnesses/">claude.dev</a></td>
+</tr>
+<tr>
+<td>A verification ritual made the support benchmark 23% more expensive (<a href="https://youtu.be/QvQciQvf9Zo?t=184">3:04</a>)</td>
+<td>Verified</td>
+<td>1.59¢ → 1.95¢ per ticket, no accuracy gain; toy benchmark: <a href="https://claude.dev/blog/unhobbling-agent-harnesses/">claude.dev</a></td>
+</tr>
+<tr>
+<td>Reviewing after every tool call raised cost by 89% (<a href="https://youtu.be/QvQciQvf9Zo?t=245">4:05</a>)</td>
+<td>Verified</td>
+<td>1.81¢ → 3.42¢ per ticket: <a href="https://claude.dev/blog/unhobbling-agent-harnesses/">claude.dev</a></td>
+</tr>
+<tr>
+<td>Forced specialist sub-agents is the “55% pattern”; a single agent with skills often did better (<a href="https://youtu.be/QvQciQvf9Zo?t=430">7:10</a>, <a href="https://youtu.be/QvQciQvf9Zo?t=523">8:43</a>)</td>
+<td>Verified</td>
+<td>+55% (1.63¢ → 2.52¢); the post’s quote matches: <a href="https://claude.dev/blog/unhobbling-agent-harnesses/">claude.dev</a></td>
+</tr>
+<tr>
+<td>A 6,000-token budget for 12 tickets resolved 41%; 100% used 40k tokens (<a href="https://youtu.be/QvQciQvf9Zo?t=584">9:44</a>)</td>
+<td>Refined</td>
+<td>41% is for the last five tickets per shift; 40k was the <em>budget</em> for the 100% run, not tokens used: <a href="https://claude.dev/blog/unhobbling-agent-harnesses/">claude.dev</a></td>
+</tr>
+<tr>
+<td>Opus is highly responsive to elapsed time when the harness shows it (<a href="https://youtu.be/QvQciQvf9Zo?t=614">10:14</a>)</td>
+<td>Verified</td>
+<td>The post says this about Opus 5.5: <a href="https://claude.dev/blog/unhobbling-agent-harnesses/">claude.dev</a></td>
+</tr>
+<tr>
+<td>Boosters like “be extra careful” make it more expensive (<a href="https://youtu.be/QvQciQvf9Zo?t=644">10:44</a>)</td>
+<td>Missing context</td>
+<td>The post reports +11%; an independent rerun on seven models measured under 4%: <a href="https://news.sulat.com/2026/12/09/anthropic-unhobbling-agent-harnesses/">Sulat</a></td>
+</tr>
+<tr>
+<td>The article provides a “doctor prompt audit” and a “doctor harness audit” (<a href="https://youtu.be/QvQciQvf9Zo?t=399">6:39</a>)</td>
+<td>Refined</td>
+<td>The commands are <code>/doctor prompt-audit</code>, <code>/claude-api prompt-audit</code> and <code>/claude-api harness-audit</code>: <a href="https://claude.dev/blog/unhobbling-agent-harnesses/">claude.dev</a></td>
+</tr>
+<tr>
+<td>If work looks shallow, increase effort before adding instructions (<a href="https://youtu.be/QvQciQvf9Zo?t=705">11:45</a>)</td>
+<td>Verified</td>
+<td>The post’s guidance on effort: <a href="https://claude.dev/blog/unhobbling-agent-harnesses/">claude.dev</a></td>
+</tr>
+<tr>
+<td>Boris Cherny advises deleting instructions about every six months (<a href="https://youtu.be/QvQciQvf9Zo?t=92">1:32</a>)</td>
+<td>Unverified</td>
+<td>Widely reported from a Y Combinator interview; no primary transcript found: <a href="https://www.htx.com/en-in/news/Market%20Analysis-fzDxlByZ/">HTX summary</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="sources--further-reading">Sources &amp; further reading</h2>
+<ul>
+<li><a href="https://claude.dev/blog/unhobbling-agent-harnesses/">Unhobbling agent harnesses (Anthropic / Claude blog)</a>: the primary post by Lance Martin, with all benchmark figures and the audit commands</li>
+<li><a href="https://news.sulat.com/2026/12/09/anthropic-unhobbling-agent-harnesses/">Anthropic’s unhobbling guide, tested on seven models (Sulat)</a>: an independent rerun; the ritual cost reproduces, the booster effect does not</li>
+<li><a href="https://agentspulse.github.io/tutorials/unhobbling-agent-harnesses/">Unhobbling agent harnesses: anti-patterns &amp; audit guide (AgentsPulse)</a>: a summary of all nine anti-patterns, including the ones the video skips</li>
+<li><a href="https://dev.to/naditu/unhobbling-agent-harnesses-9-anthropic-anti-patterns-toy-benchmark-caveats-which-erp-gates-must-3gpa">9 anti-patterns and which ERP gates must stay (DEV Community)</a>: a critical take on the toy-benchmark caveats</li>
+<li><a href="https://www.htx.com/en-in/news/Market%20Analysis-fzDxlByZ/">The Father of Claude Code: harness has a shelf life of six months (HTX)</a>: secondary coverage of Boris Cherny’s “delete every six months” advice</li>
+</ul>
+<h2 id="timestamp-index">Timestamp index</h2>
+<ul>
+<li><a href="https://youtu.be/QvQciQvf9Zo?t=0">0:00</a> Intro: Anthropic’s harness anti-patterns post</li>
+<li><a href="https://youtu.be/QvQciQvf9Zo?t=30">0:30</a> Getting out of Claude’s way</li>
+<li><a href="https://youtu.be/QvQciQvf9Zo?t=125">2:05</a> Verification rituals (+23%)</li>
+<li><a href="https://youtu.be/QvQciQvf9Zo?t=235">3:55</a> Redundant review steps (+89%) and fixed paths</li>
+<li><a href="https://youtu.be/QvQciQvf9Zo?t=338">5:38</a> Sponsor segment (free SOP)</li>
+<li><a href="https://youtu.be/QvQciQvf9Zo?t=377">6:17</a> Running the prompt audit on his own setup</li>
+<li><a href="https://youtu.be/QvQciQvf9Zo?t=494">8:14</a> Forced sub-agents</li>
+<li><a href="https://youtu.be/QvQciQvf9Zo?t=548">9:08</a> Token and time budgets</li>
+<li><a href="https://youtu.be/QvQciQvf9Zo?t=644">10:44</a> Overall guidance: boosters, effort, process</li>
+<li><a href="https://youtu.be/QvQciQvf9Zo?t=788">13:08</a> Final thoughts</li>
+</ul>
+<p><em>Basis: AI-assisted analysis of the video; claims checked against the linked sources.</em></p>
+</div><p class="entry-note" data-pagefind-ignore>AI-assisted analysis; claims checked against the linked sources.</p></article></div></main><footer class="site-footer"><div class="wrap"><div><p class="foot-brand">Agora</p><p>An Agentic News Diary. AI-assisted notes on AI, finance, technology, business and politics, reviewed before they are published.</p></div><nav aria-labelledby="foot-read"><h2 id="foot-read">Read</h2><ul><li><a href="/agora-the-news-tracker/ai/">AI</a></li><li><a href="/agora-the-news-tracker/finance/">Finance</a></li><li><a href="/agora-the-news-tracker/technology/">Technology</a></li><li><a href="/agora-the-news-tracker/business/">Business</a></li><li><a href="/agora-the-news-tracker/politics/">Politics</a></li><li><a href="/agora-the-news-tracker/cosmos/">Cosmos</a></li><li><a href="/agora-the-news-tracker/diary/">Diary</a></li><li><a href="/agora-the-news-tracker/topics/">Topics</a></li></ul></nav><nav aria-labelledby="foot-agora"><h2 id="foot-agora">Agora</h2><ul><li><a href="/agora-the-news-tracker/about/">About</a></li><li><a href="/agora-the-news-tracker/guide/">Guide</a></li><li><a href="/agora-the-news-tracker/search/">Search</a></li><li><a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></li></ul></nav></div></footer><script>
+      (function () {
+        var root = document.documentElement;
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        function effective() {
+          var t = root.getAttribute('data-theme');
+          if (t) return t;
+          return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        function label() {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          btn.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+        }
+        btn.addEventListener('click', function () {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          try { localStorage.setItem('agora-theme', next); } catch (e) {}
+          label();
+        });
+        label();
+      })();
+      (function () {
+        // Cmd+K / Ctrl+K focuses the search field.
+        var input = document.getElementById('site-search');
+        var key = document.getElementById('search-key');
+        if (!input) return;
+        var mac = /Mac|iPhone|iPad/.test(navigator.platform || '');
+        if (key) key.textContent = mac ? '⌘K' : 'Ctrl K';
+        document.addEventListener('keydown', function (e) {
+          if ((e.metaKey || e.ctrlKey) && (e.key === 'k' || e.key === 'K')) {
+            e.preventDefault();
+            input.focus();
+            input.select();
+          }
+        });
+      })();
+    </script></body></html>

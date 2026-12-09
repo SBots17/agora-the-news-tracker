@@ -1,0 +1,192 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Rise of the Agent Workforce: Rethinking Agent Infrastructure — Ankit Mathur, Databricks · Agora</title><meta name="description" content="Databricks AI-infrastructure engineer Ankit Mathur argues that teams of agents need a branchable world to explore safely: databases, memory, file systems and sandboxes that can be cloned instantly. He shows how Databricks builds this on Neon's copy-on-write Postgres and uses it to repair broken data pipelines and investigate security incidents in parallel. The ideas are clear, but the talk shows no measured results."><link rel="canonical" href="https://sbots17.github.io/agora-the-news-tracker/videos/the-rise-of-the-agent-workforce-rethinking-agent-infrastructure-ankit-mathur/"><meta name="color-scheme" content="light dark"><link rel="icon" href="/agora-the-news-tracker/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/agora-the-news-tracker/apple-touch-icon.png"><link rel="alternate" type="application/rss+xml" title="Agora — all items" href="/agora-the-news-tracker/rss.xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Piazzolla:opsz,wght@8..30,400..700&family=Noto+Sans+Mono:wght@400;500&display=swap"><script>
+      (function () {
+        try {
+          var t = localStorage.getItem('agora-theme');
+          if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+      })();
+    </script><link rel="stylesheet" href="/agora-the-news-tracker/_astro/Base.BtSqSF7Q.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="topbar"><div class="wrap"><a class="brand" href="/agora-the-news-tracker/"><img class="brand-mark" src="/agora-the-news-tracker/favicon.svg" alt="" width="34" height="34"><span class="brand-name">Agora</span></a><nav class="streams-nav" aria-label="Main"><ul><li><a href="/agora-the-news-tracker/ai/">AI</a></li><li><a href="/agora-the-news-tracker/finance/">Finance</a></li><li><a href="/agora-the-news-tracker/technology/">Technology</a></li><li><a href="/agora-the-news-tracker/business/">Business</a></li><li><a href="/agora-the-news-tracker/politics/">Politics</a></li><li><a href="/agora-the-news-tracker/cosmos/">Cosmos</a></li><li><a href="/agora-the-news-tracker/diary/">Diary</a></li><li><a href="/agora-the-news-tracker/topics/">Topics</a></li><li class="nav-extra"><a href="/agora-the-news-tracker/about/">About</a></li></ul></nav><div class="tools"><a class="icon-btn search-link" href="/agora-the-news-tracker/search/" aria-label="Search"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"></circle><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.6"></path></svg></a><form class="search" role="search" action="/agora-the-news-tracker/search/" method="get"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.8"></circle><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.8"></path></svg><label class="visually-hidden" for="site-search">Search the analyses</label><input id="site-search" name="q" type="search" placeholder="Search" autocomplete="off"><kbd aria-hidden="true" id="search-key">⌘K</kbd></form><button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path></svg></button><a class="btn btn-primary" href="/agora-the-news-tracker/rss.xml">Subscribe</a><a class="btn btn-ghost guide-btn" href="/agora-the-news-tracker/guide/">Guide</a><details class="more-menu"><summary class="icon-btn" aria-label="More pages"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg></summary><ul><li><a href="/agora-the-news-tracker/about/">About</a></li><li><a href="/agora-the-news-tracker/guide/">Guide</a></li><li><a href="/agora-the-news-tracker/search/">Search</a></li><li><a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></li></ul></details></div></div></header><main id="main"><div class="wrap"><article class="entry" data-pagefind-body><header class="entry-head"><p class="kicker"><span>Video</span> · <a href="/agora-the-news-tracker/ai/" data-pagefind-filter="category">AI</a></p><h1>The Rise of the Agent Workforce: Rethinking Agent Infrastructure — Ankit Mathur, Databricks</h1><p class="dek">Databricks AI-infrastructure engineer Ankit Mathur argues that teams of agents need a branchable world to explore safely: databases, memory, file systems and sandboxes that can be cloned instantly. He shows how Databricks builds this on Neon&#39;s copy-on-write Postgres and uses it to repair broken data pipelines and investigate security incidents in parallel. The ideas are clear, but the talk shows no measured results.</p><figure class="entry-figure"><a href="https://www.youtube.com/watch?v=1KedACPCONk" target="_blank" rel="noopener noreferrer"><img src="https://i.ytimg.com/vi/1KedACPCONk/maxresdefault.jpg" alt="Watch “The Rise of the Agent Workforce: Rethinking Agent Infrastructure — Ankit Mathur, Databricks” on YouTube (opens in a new tab)" width="1280" height="720" referrerpolicy="no-referrer" data-pagefind-meta="image[src], image_alt[alt]"></a><figcaption class="credit meta">Video: <a href="https://www.youtube.com/watch?v=1KedACPCONk" target="_blank" rel="noopener noreferrer">AI Engineer</a> · 17:04 · <time datetime="2026-12-08">2026-12-08</time></figcaption></figure><ul class="tags" aria-label="Tags"><li>Databricks</li><li>Neon</li><li>AI agents</li><li>agent infrastructure</li><li>Postgres</li><li>database branching</li><li>agent memory</li><li>security</li></ul><p class="topic-links meta">Topics: <a href="/agora-the-news-tracker/topics/ai-coding-agents/">AI coding agents</a></p></header><div class="prose"><p>In this 17-minute AI Engineer talk, Ankit Mathur (AI infrastructure, Databricks) says the next step for agents is teams that explore many solutions at once. That needs a faithful, isolated copy of the real world for each attempt, not more unit tests. He describes how Databricks made every agent primitive branchable on top of Neon, the serverless Postgres company it agreed to buy in 2025: conversation state, memory, file systems, sandboxes and even whole data platforms. The talk explains the reasoning well, but it is a vendor talk. It shows no benchmarks, success rates or customer results, so its claims of effectiveness remain the speaker’s own.</p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li>The argument: exploration needs a simulated reality</li>
+<li>What Databricks made branchable</li>
+<li>Two use cases: broken pipelines and security incidents</li>
+<li>Assessment</li>
+<li>Key takeaways</li>
+<li>Claims checked</li>
+<li>Sources &amp; further reading</li>
+<li>Timestamp index</li>
+</ul>
+<h2 id="the-argument-exploration-needs-a-simulated-reality">The argument: exploration needs a simulated reality</h2>
+<p>Mathur starts from chess (<a href="https://youtu.be/1KedACPCONk?t=31">0:31</a>). Computers beat humans by exploring the decision space better, which works because chess can be modelled, simulated and scored. Agents from the big labs do well on similarly well-formed problems such as verifiable maths (<a href="https://youtu.be/1KedACPCONk?t=94">1:34</a>). Everyday engineering lacks that safe sandbox.</p>
+<p>He then makes the “software factory” point (<a href="https://youtu.be/1KedACPCONk?t=187">3:07</a>). If agents merge tens of PRs a minute, a branch is out of date the moment it is created, so verification shifts to after the merge. His “a little bit radical” proposal (<a href="https://youtu.be/1KedACPCONk?t=247">4:07</a>) is to give agents a faithful reproduction of production instead of writing thousands of unit tests, and then run many explorations against it in parallel.</p>
+<h2 id="what-databricks-made-branchable">What Databricks made branchable</h2>
+<table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>What branching gives</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Database / conversation state</td>
+<td>A forked agent inherits history; replies on one branch do not touch the other</td>
+<td><a href="https://youtu.be/1KedACPCONk?t=461">7:41</a></td>
+</tr>
+<tr>
+<td>Memory</td>
+<td>Agents <em>propose</em> memories on a branch and merge them back only if they generalise. An offline agent “dreams overnight” to resolve conflicts and stale notes.</td>
+<td><a href="https://youtu.be/1KedACPCONk?t=492">8:12</a></td>
+</tr>
+<tr>
+<td>Storage engine</td>
+<td>Neon separates compute from storage, so branches are copy-on-write</td>
+<td><a href="https://youtu.be/1KedACPCONk?t=641">10:41</a></td>
+</tr>
+<tr>
+<td>File system / sandbox</td>
+<td>Branched agents start with the parent’s notes and scripts. A local cache syncs with a remote cache to keep branching fast.</td>
+<td><a href="https://youtu.be/1KedACPCONk?t=673">11:13</a></td>
+</tr>
+</tbody>
+</table>
+<p>He gives one useful empirical note: branched agents started <em>without</em> the parent’s files “just wasn’t as effective” (<a href="https://youtu.be/1KedACPCONk?t=705">11:45</a>). Without branchable memory, quality also dropped as parallelism grew (<a href="https://youtu.be/1KedACPCONk?t=615">10:15</a>). Both are anecdotes with no numbers. He compares the memory design to dynamic programming: agents should avoid re-exploring paths already covered, but still be allowed to when needed.</p>
+<h2 id="two-use-cases-broken-pipelines-and-security-incidents">Two use cases: broken pipelines and security incidents</h2>
+<p><strong>Data pipelines</strong> (<a href="https://youtu.be/1KedACPCONk?t=277">4:37</a>). A broken pipeline can stop a business for the day. Letting an agent work on production is risky because writes may not be idempotent and reads can be costly. Databricks branched “the entire data platform”: tables, compute and governance. Agents can then test, for example, rerunning a modified upstream pipeline, and try about 10 hypotheses in parallel (<a href="https://youtu.be/1KedACPCONk?t=369">6:09</a>). The stated goal is to move from “AI-assisted” fixes, where a human reads a theory from an LLM, to hands-off, “full auto” repair.</p>
+<p><strong>Security incidents</strong> (<a href="https://youtu.be/1KedACPCONk?t=826">13:46</a>). Agents create vulnerabilities, so Mathur argues agents must also watch for them. After an agent builds an incident timeline, the investigation agent is branched. One branch checks a recent deployment, and another checks a possibly compromised identity, each in an isolated copy of conversation, memory and storage. Where possible, the service under investigation is branched too (<a href="https://youtu.be/1KedACPCONk?t=917">15:17</a>). He presents this as removing humans as the approval layer that holds back agents’ tenacity.</p>
+<h2 id="assessment">Assessment</h2>
+<ul>
+<li><strong>Strong point:</strong> “Branch the whole working state, not just the chat” is a clear and useful framing. It matches what Neon’s documentation says branching provides: isolated, copy-on-write clones that do not load the parent.</li>
+<li><strong>Gaps:</strong> There are no figures on cost, branch latency, how often parallel agents actually fix a pipeline, or how merges of proposed memories are judged. Branching the “entire data platform”, including compute and governance, is a large claim and is not demonstrated.</li>
+<li><strong>Unaddressed risks:</strong> Branches do not isolate external side effects such as emails, third-party APIs or payments. Neon’s own docs also warn that branches copy sequences and can generate duplicate IDs. Running fixes “full auto” on pipelines still means trusting the merge back to production. The talk does not cover any of this.</li>
+<li><strong>Context:</strong> This is a Databricks/Neon product pitch. Neon’s branching is a real, documented feature. The broader “agent platform” built on it is described rather than shown.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Mathur’s thesis: teams of agents exploring many paths at once need cheap, faithful, isolated copies of the real environment.</li>
+<li>Databricks reports branching conversation state, memory, file systems, sandboxes and, internally, whole data pipelines, all built on Neon’s copy-on-write Postgres.</li>
+<li>Memory is treated as something agents <em>propose</em> on a branch and consolidate offline, not something written directly to a shared store.</li>
+<li>The two showcase uses are parallel repair of broken data pipelines (about 10 hypotheses at once) and parallel security-incident investigation.</li>
+<li>No quantitative results are given. Treat the effectiveness claims as the vendor’s view.</li>
+</ul>
+<h2 id="claims-checked">Claims checked</h2>
+<table>
+<thead>
+<tr>
+<th>Claim</th>
+<th>Verdict</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The agent platform “started with the Neon database”, which Databricks now runs (<a href="https://youtu.be/1KedACPCONk?t=411">6:51</a>)</td>
+<td>Verified</td>
+<td>Databricks announced its intent to acquire Neon on 14 May 2025 (reported at about $1 bn). Neon now says it joined Databricks in 2025. <a href="https://databricks.com/company/newsroom/press-releases/databricks-agrees-acquire-neon-help-developers-deliver-ai-systems">Databricks press release</a></td>
+</tr>
+<tr>
+<td>Neon is a branchable database (<a href="https://youtu.be/1KedACPCONk?t=430">7:10</a>)</td>
+<td>Verified</td>
+<td>Neon docs: a branch is a copy-on-write clone, and changes to it are independent of the parent. <a href="https://neon.com/docs/introduction/branching">Neon branching docs</a></td>
+</tr>
+<tr>
+<td>Neon separates compute from storage, which enables copy-on-write branching (<a href="https://youtu.be/1KedACPCONk?t=641">10:41</a>)</td>
+<td>Verified</td>
+<td>The press release cites Neon’s “full separation of compute and storage” and instant branching of schema and data. <a href="https://databricks.com/company/newsroom/press-releases/databricks-agrees-acquire-neon-help-developers-deliver-ai-systems">Databricks press release</a></td>
+</tr>
+<tr>
+<td>“Postgres native agent platform” at Databricks (<a href="https://youtu.be/1KedACPCONk?t=411">6:51</a>)</td>
+<td>Missing context</td>
+<td>Databricks’ public Postgres product on Neon is Lakebase: preview in June 2025, then GA on AWS in early 2026 and on Azure in March 2026. The internal agent platform described in the talk is not publicly documented. <a href="https://databricks.com/blog/databricks-lakebase-generally-available">Lakebase GA</a></td>
+</tr>
+<tr>
+<td>Branch writes do not affect the other branch (<a href="https://youtu.be/1KedACPCONk?t=492">8:12</a>)</td>
+<td>Missing context</td>
+<td>This holds for data, but Neon notes that sequences and identity columns are copied, so branches can generate the same IDs. <a href="https://neon.com/docs/introduction/branching">Neon branching docs</a></td>
+</tr>
+<tr>
+<td>“Tens of thousands of data pipelines on Databricks” (<a href="https://youtu.be/1KedACPCONk?t=277">4:37</a>)</td>
+<td>Unverified</td>
+<td>No public figure found. The claim is plausible given Databricks’ size, but it is the speaker’s own statement.</td>
+</tr>
+<tr>
+<td>Agents investigate about 10 pipeline hypotheses in parallel and reach “a faithful conclusion” (<a href="https://youtu.be/1KedACPCONk?t=369">6:09</a>)</td>
+<td>Unverified</td>
+<td>The talk gives no data or case study.</td>
+</tr>
+<tr>
+<td>Karpathy said agents are “far more tenacious than any human” (<a href="https://youtu.be/1KedACPCONk?t=948">15:48</a>)</td>
+<td>Refined</td>
+<td>Karpathy’s January 2026 coding notes have a point on “tenacity”: agents “never get tired, they never get demoralized, they just keep going”. The superlative “in the history of software” is not in the summaries found. <a href="https://notes-9sk.pages.dev/source--karpathy-llm-coding-notes">Notes summary</a></td>
+</tr>
+<tr>
+<td>Computers became far better than humans at chess “a long time ago” (<a href="https://youtu.be/1KedACPCONk?t=31">0:31</a>)</td>
+<td>Verified</td>
+<td>IBM’s Deep Blue beat world champion Garry Kasparov in 1997. This is common knowledge and was not checked against a source here.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="sources--further-reading">Sources &amp; further reading</h2>
+<ul>
+<li><a href="https://databricks.com/company/newsroom/press-releases/databricks-agrees-acquire-neon-help-developers-deliver-ai-systems">Databricks agrees to acquire Neon (press release)</a>: deal announcement, Neon’s architecture, and the claim that 80% of Neon databases are created by agents</li>
+<li><a href="https://neon.com/docs/introduction/branching">Neon docs: Branching</a>: how copy-on-write branches work and their caveats (linked in the video description)</li>
+<li><a href="https://neon.com/docs/introduction/neon-and-lakebase">Neon and Lakebase</a>: how Neon relates to Databricks’ Lakebase</li>
+<li><a href="https://databricks.com/blog/databricks-lakebase-generally-available">Databricks Lakebase generally available</a>: Databricks’ Postgres product built on Neon</li>
+<li><a href="https://www.databricks.com/blog/lakebase-holiday-update">Lakebase holiday update</a>: copy-on-write branching exposed to Lakebase customers</li>
+<li><a href="https://notes-9sk.pages.dev/source--karpathy-llm-coding-notes">Karpathy LLM coding notes (summary)</a>: secondary summary of the January 2026 notes quoted in the talk</li>
+<li><a href="https://techcrunch.com/?p=3007047">TechCrunch: Databricks to buy Neon for $1B</a>: news coverage of the deal</li>
+</ul>
+<h2 id="timestamp-index">Timestamp index</h2>
+<ul>
+<li><a href="https://youtu.be/1KedACPCONk?t=0">0:00</a> Why agents need to explore (chess analogy)</li>
+<li><a href="https://youtu.be/1KedACPCONk?t=160">2:40</a> Agent teams need realistic worlds; software factories</li>
+<li><a href="https://youtu.be/1KedACPCONk?t=247">4:07</a> Simulate reality instead of writing thousands of unit tests</li>
+<li><a href="https://youtu.be/1KedACPCONk?t=284">4:44</a> Fix broken data pipelines in isolated branches</li>
+<li><a href="https://youtu.be/1KedACPCONk?t=411">6:51</a> A Postgres-native agent platform on Neon</li>
+<li><a href="https://youtu.be/1KedACPCONk?t=497">8:17</a> Shared memory and branchable memories</li>
+<li><a href="https://youtu.be/1KedACPCONk?t=641">10:41</a> Copy-on-write database branching</li>
+<li><a href="https://youtu.be/1KedACPCONk?t=673">11:13</a> Branchable file systems and sandboxes</li>
+<li><a href="https://youtu.be/1KedACPCONk?t=816">13:36</a> Investigate security incidents in parallel</li>
+<li><a href="https://youtu.be/1KedACPCONk?t=980">16:20</a> Conclusion: infrastructure must be branchable</li>
+</ul>
+<p><em>Basis: AI-assisted analysis of the video; claims checked against the linked sources.</em></p>
+</div><p class="entry-note" data-pagefind-ignore>AI-assisted analysis; claims checked against the linked sources.</p></article></div></main><footer class="site-footer"><div class="wrap"><div><p class="foot-brand">Agora</p><p>An Agentic News Diary. AI-assisted notes on AI, finance, technology, business and politics, reviewed before they are published.</p></div><nav aria-labelledby="foot-read"><h2 id="foot-read">Read</h2><ul><li><a href="/agora-the-news-tracker/ai/">AI</a></li><li><a href="/agora-the-news-tracker/finance/">Finance</a></li><li><a href="/agora-the-news-tracker/technology/">Technology</a></li><li><a href="/agora-the-news-tracker/business/">Business</a></li><li><a href="/agora-the-news-tracker/politics/">Politics</a></li><li><a href="/agora-the-news-tracker/cosmos/">Cosmos</a></li><li><a href="/agora-the-news-tracker/diary/">Diary</a></li><li><a href="/agora-the-news-tracker/topics/">Topics</a></li></ul></nav><nav aria-labelledby="foot-agora"><h2 id="foot-agora">Agora</h2><ul><li><a href="/agora-the-news-tracker/about/">About</a></li><li><a href="/agora-the-news-tracker/guide/">Guide</a></li><li><a href="/agora-the-news-tracker/search/">Search</a></li><li><a href="/agora-the-news-tracker/rss.xml">Subscribe (RSS)</a></li></ul></nav></div></footer><script>
+      (function () {
+        var root = document.documentElement;
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        function effective() {
+          var t = root.getAttribute('data-theme');
+          if (t) return t;
+          return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        function label() {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          btn.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+        }
+        btn.addEventListener('click', function () {
+          var next = effective() === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          try { localStorage.setItem('agora-theme', next); } catch (e) {}
+          label();
+        });
+        label();
+      })();
+      (function () {
+        // Cmd+K / Ctrl+K focuses the search field.
+        var input = document.getElementById('site-search');
+        var key = document.getElementById('search-key');
+        if (!input) return;
+        var mac = /Mac|iPhone|iPad/.test(navigator.platform || '');
+        if (key) key.textContent = mac ? '⌘K' : 'Ctrl K';
+        document.addEventListener('keydown', function (e) {
+          if ((e.metaKey || e.ctrlKey) && (e.key === 'k' || e.key === 'K')) {
+            e.preventDefault();
+            input.focus();
+            input.select();
+          }
+        });
+      })();
+    </script></body></html>
